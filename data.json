@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-18T09:11:38.660121+00:00",
+  "generated_at": "2026-12-19T08:54:46.606157+00:00",
   "categories": {
     "affairs": [
+      {
+        "title": "‘AI does not replace engineering judgement; it elevates it’: Chethan Seegehalli, Siemens Technology",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYWx0Ym9VaUdBc3dreE1ISWhIM2xTc1p4TTg3N0JQUjlCY2xlUkZiMU00WklBOUtXcDZXYlE2MVRyangxNG8tTWN1YkE3Yzl5TDJKNTBsNUNWeHE2R1pvTTBLS3ZXMzZfMnBpNG1sUnpHbVp0TFdmR1VFLVp1dnRjSXZSa3lTS2ZGX21LTElmTElUNlNzUW1FWmxRbERCUGFQS3hQTDdnUEVWVW11Mkh4VkpvdmJXYkNIc1E?oc=5",
+        "source": "SME Futures",
+        "published": "Sat, 19 Dec 2026 05:53:00 GMT"
+      },
+      {
+        "title": "CGC Landran Inaugurates Agentic AI Lab in Collaboration with Intel India",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXJOOWpXUHdHeEpuTVpzaVlESFhKdW9HaVB4bHRJbk5ZNmtIY25KbWM5Ry1NdkhXVUhVTUhtd2gxQ2VHZHpYYWM2RFFLRVhjNW9NcGVkdDA3a0ZFb2xRcVpLbTZNN2NYNmVlSXhIRTM0U3RFcV9JVE5Gc24tWTNkSjBnV09rS1d6aVp2RkkydXVVaDd5RkJCTHR2YnoyV28?oc=5",
+        "source": "Yahoo Finance",
+        "published": "Fri, 18 Dec 2026 03:30:00 GMT"
+      },
+      {
+        "title": "Enterprise Agentic Quotient: India's readiness to scale agentic AI",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbTk5eF9jbU5EbzBQWVNFZVplRlFRRnFrVEFQOVJ4QzBieW5MM2l5OEg2RlJzYlNLbnJ2b29hRk1iZFAxSTR3MjNDVkYzMlFMWkVCN29Sa1p3eHQyem5qZFh6X05zOFdsQWs3UW94QWk1NTVNVVY2SmVqdmVuVFR2dA?oc=5",
+        "source": "Deloitte",
+        "published": "Tue, 08 Dec 2026 09:52:57 GMT"
+      },
       {
         "title": "Agentic AI Adoption in Indian Enterprises: Growing Adoption, Nascent Scale",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVzJMOTh2eHRYS1pwcW5rbUtjZVRCcWE1OEpwcV91RzFMZEctSTl2OGlRRTdoZ2JNdXo5TDlaaENoX2xBa001OHJoSnc2eF9Hdl9iRTZYQzY0NnMzcVNYRm5FTEticm5GNjVjSXZNVWQzVWxwV1FFV1lpaWxCODZtd2lLQi1VRXhwcVZtQndKX2VOei1IV2xEZWxVWDN2NEFYR3FvNUtiUE1mUFJVV21TLTA3dGM2b1hGRWpZRFhxTQ?oc=5",
@@ -9,28 +27,10 @@
         "published": "Sat, 12 Dec 2026 11:06:26 GMT"
       },
       {
-        "title": "CGC Landran Inaugurates Agentic AI Lab in Collaboration with Intel India",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMlZMaks3Q0RZNlljbzZwWUtDRVZSLUJoSXFYMzZnZTc5OWJGMnB6X3V2ME9Qb216Rkt4SWtNOGh1cVFPQ0ZxTjBJTWVpRWhCMzdJNGlJWndFbHNzMDhpUUxBQ05ZZF9kZWJqZkJUdnBqTC1COG1GN0hEa0d2QUZiWFUwSnB3NGdpcy1yX2NySng1bzBJanNUbkRlUHBfYTk4b0I4bHVaSVRQd1NFRGREdFhVVGs4T2p3SWpGcFdoUF9wdnhEbzk4U2dnVQ?oc=5",
-        "source": "PR Newswire",
-        "published": "Fri, 18 Dec 2026 03:32:50 GMT"
-      },
-      {
-        "title": "Learn, transform every 2-3 years: AWS's VP Agentic AI to young engineers",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOc3lYa09BOUROSjFJS2p6YmdVaWNqTmVGSjdTbThDWUFGZUtQaTZJaHVzaUVXVlJpWUlseUNHZ0lSOFNOZzRBdHEtbjFBbk1LLUZ1NVl0Wm11eFNWZlJ1TVpoa3BsdUE5bGwxbjEyX3hjZXVmSFMtb3g4MTFvNUJUT2FWNmFGQ3BuQlpzRGxXWXBlVzlkWFRQSFFDUVJpdmx3ZS1mZHdXRnNhOEFJcjFIWXUzbVVNYmJCQk84M1BIandsbUhpNWNfT3JWcl9fU0ZhN2VDbG9pdEtja0RjZzV4N0pvZlotaU82ZWtYcFRlY3TSAfYBQVVfeXFMTXJTei1DRUhRYmtKLTRRaHdkcTU4MDFYalFSb1RqQ1IwQVJqU2dsZ0pkMWZ5eW1Gek0wQm96REk5NGVIX25nMjM1VFlsRVIwSEJ6eFpaNzhZSHMwM2NHVDhjTkRWX1NqTENucnBHd2IwMlBVNFhwaWp1aFFQUDZGNVA5OXVBbGI1WkhaSWNaS3FpN0RSQWdKTzZadTBFYncydWplTG9PZU55d1plZ283dFpBeHZmOXlGYi1fa2UwTHFONlBxUGcwS0NmOGhRM19jTno5OXh1czFjUmJtcWg4MEhYdnNWd3Q3TjdJOWR2QkE4X0pIS2ZR?oc=5",
-        "source": "Business Standard",
-        "published": "Sun, 13 Dec 2026 11:31:17 GMT"
-      },
-      {
         "title": "How Agentic AI is transforming the future of procurement",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1pHdlo1cWhzQmxZYjRuZFV2d3JIck5oTVVqcnRCQmlxdWlIZmNDcy1lc3J4WFJDVC1EWkZpbGJhSmpJTHExWGdacVBseFd1Y3BxZlF5UWJKMlhEMy01WWVhYTl1TFJXMVNYUUFfOEhJbVZMNTJBOXBPV3NySjNpSFpoS1cwWlRKUldmM1Vpa2Z1Rm43azQzcA?oc=5",
         "source": "EY",
         "published": "Thu, 26 Nov 2026 10:15:55 GMT"
-      },
-      {
-        "title": "Cisco's Jeetu Patel on the Future of AI, Agentic AI & Cybersecurity | Fortune India: In Conversation",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRWlIQnhkZ1ltb0dwVzZoUXc5VnZPWG5EMkIwcjlXekM0dG1WeVR2NzJnS3BvUWV2emhUVDhybS1pMzRuVGRHc2oxd3N5WlZZVEx4NmRTdjBaWld5WDM0YzBjUHJYRmVHc090NDJWT0NXcm43dTZvTEVEZHBpNWNvRjZ5LU40a2NKR2FOUWFORkVvRnlESlV0VHZwWGZ5bzVBdHVGNzl4WWNzRXh4M2lMMXp1MF9aRC12REdFR2ZncE9RMmd4X195UlBRMUs2S3poVnNPU1d3ejdMNDjSAegBQVVfeXFMTnlrcWV1Q3l2ejg2R1VNMHpvcHJwWlpYZE5qZ3NzbTRNQk5OVFplT2FPSUxIYnBlWkp0cDk3MFE3OE1GN3FLbDRMUDAxNkhrZ3VqcllFZzZ4MFVUZzB6UnNYLWFINXdSZTY5bXp3UkNlZ2FpWVRwa2tzX0hHa2RYY0xYc2ZYMWNuQ2ltWjY2azJORDQzaW9fdHRMRm85V3haaHpIVHhJMzQzeGRaY1N0QUNKUDB4NlRtUFo1U25uSEY4dWFkTl9KZWhSXzh4UEtHSl9DWk41c3NKODg5T0VlRHprOGVONW1QMQ?oc=5",
-        "source": "Fortune India",
-        "published": "Wed, 16 Dec 2026 12:06:49 GMT"
       },
       {
         "title": "NIELIT and Intel India Organized National Leadership Dialogue and Launched Agentic AI Skilling Programs for Preparing India’s Workforce for the Agentic AI Era",
@@ -41,10 +41,10 @@
     ],
     "layoffs": [
       {
-        "title": "Tech is booming. Its laid-off workers are scrambling",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYlJXRzRXS3d2QV9mODlDblZHNTZyRWF3VldPUWc0YWN3TnVWVXh4MzFlT2hNR3RhZE5fVjhjcmRsakEwdG8wZDRuUGhuaDRrY1lkaFV4X3lMakZTZlpZRHI0c1RjUW5Qdm1qa1pUZWRtTkkyMERTdkZEejZXOEdvQzQ0TUEtNEE?oc=5",
-        "source": "The Guardian",
-        "published": "Thu, 17 Dec 2026 23:08:00 GMT"
+        "title": "Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVXNQT0NlVHdybUxuTURyN1puQ1NCRklrdjVfVzFZQVhNbnZaVDdGdllfZVc3N1Q1bmRuYlN6REw1ZG9ad0FnUlJQakNwQkd4Vm81RW9VdTlkODZEUFc2Yk4yRWYwQ3RsLXJxd19wZTVNdjRtMWFOR2NBYWR1Y1haclRXOWpzQWpOYXF4YXkwd1hZaXhucWdkOFRXM25XX2lLT0hUN1JsOVN0YkZHaGZBeFFiemFMemdKVTZoWl8zT21ScUJ0WV9yd01qdjFtNDBBc0ZCSFBEMFA5UjRESWFnR3Ntc1Jtbkl1cXdlNFl0TzR3dndSLXlJZWlndmtxcVU?oc=5",
+        "source": "Yahoo Tech",
+        "published": "Sat, 19 Dec 2026 01:11:15 GMT"
       },
       {
         "title": "Tech layoffs, AI-driven hiring: How will the employment landscape change in 2027?",
@@ -53,22 +53,22 @@
         "published": "Tue, 15 Dec 2026 10:09:02 GMT"
       },
       {
-        "title": "Oracle is cutting jobs but hiring for AI roles. Its CEO explains why",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWm5QaWxLWV9JUk1pV2NhSi04dVhlUG94M19GakRKNnh5cGF1WlVjMFFIbnExMG9BREFPdnpGVEktVXNIWFo4Tmd1LVNBVXN5WC1zY0NwX3JkMGhsdzlLNm95dGMwcXRxWFV0TC10OUtlU0JRNnR2OFF5STJlMnpBUGN0bzI2alc5ZzBsOWxrSDBudzhuYko1WkFySjVpT3NEd2ZkdmtlQk1DLXdyQ2NhTGRZZWFENnQ1azFTZ1Q4MGNPYWZrSEZiTTFyWdIB0AFBVV95cUxQUldjRDRJeW5RaVpPSEtJSFFLN1lGWllnUXdjckVBXzJXV2twQkoxMEh2Z0VERjhwODJ4dWdFR2pXWGF2bGxReW95UmVGd3B1c3c1MWZ3Q3VjWUI4RlZmZXlQaEVfaXFST2R0NXQwRDN4Y1NLUHVCNjVMcTVGTzBVWlVMZXJtMWg4cW5EUy1DbXdpdmNNWHE0bTJ4cEYxUTZ4ckdnMVdQc3FrWnNTcEJKU0NXeDNheXpjbUlGdUNVNl9nMHVJMk80a3lHRXZDVTJF?oc=5",
-        "source": "India Today",
-        "published": "Fri, 18 Dec 2026 03:24:34 GMT"
+        "title": "Tech layoffs 2026: Oracle, Amazon, Meta and Microsoft cut thousands of jobs as AI reshapes the industry",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZEtwcC1aUGwtU0FyWW50azZ5OXhUM1JUeEZLNzRoUTEzRzBXTFY5Z3RJRnZsZHMtNFh0by14OE5MSVh5dEVqOXhjS0hhZWhucnRDdlpSb0Z5TmNGcEtZNWYtSVA5aFZYX1hWWGlTYW1FSV81U0l6eVFZeFBSSWFrTFNZU3NaYldpX1RDSzdsdVVjQ1h6UW9qNUxtR3Zrc2NYRnZrc1MycnpNNjlvdkRRMDhWa0wzOGduRGkwclhjUVBWcE03cnNZZnBZcUdiRGtTZktfLXJSTDk3YkRQSVo4alBlUFRoVUhJaWdNNFNXSXlxajN50gH6AUFVX3lxTE5zbGF4dUQ0TWNnSG44RUxpb2F0N3BXMEdOcmFyY2pSQkxrRDlEcEJ1YWhjblZybUtFcnhZQlcxT0t6dll5blpqWF91eldoSW9QOGNhUGg4TzJWaDc2enJVUHdVZTlzRElfRm1KTFJINHgzaV81a05HQ2IzNjFHMjE2M3ZpelBYM2hldWJVZWVLN3QzampOWkxZWTJnZkQ0RjNzVm5tclRXb0ZnbFBnSm1QamdGX0RwaE5BOGhFWjBYZEJSWjBOTUQ1REVhUFMwMmlPZ1ZIVURNajZvR3pad1lWbmRBVEZrQjZiaktSWkhYZGZJQ1dKam5kTVE?oc=5",
+        "source": "Moneycontrol.com",
+        "published": "Fri, 18 Dec 2026 10:00:17 GMT"
       },
       {
-        "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcVJEa2JleV9rQ1ZDako5UnotNXJkYlJySjVBLWFuWHBBaHN0NV9UN2NrbWk5QWJPbVR3aVM1a0xPMlNjSEEyaHNyMTV1MGw0UmxzSGdndVlPWkdVb05TVVdyczFlVGpRVGx1UmhNSVJqSFRsb21peVh2OUNOY2Y1WU05dTd3LTJHRzQxZE52MFNwd0FGMFdYS19SanFWSkFxb2pJQU4zYXpQR1VmMTZXYlZma1BtVFJWRXBNdFlCcFVZNXFQVzZabG95YjF0ZjR1OWJaMl9GSlRaWkhJWENxSTBacUs1eW5zT2VuTlpNcExwZU9sclJqUWRENm1zZw?oc=5",
-        "source": "Yahoo Tech",
-        "published": "Tue, 15 Dec 2026 13:11:56 GMT"
+        "title": "AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Moved to Copilots and Governance",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDJmak9ZWTM5cU0tallmT1NsMU56dGNFS1lJU2cwLWREekxad2xnUHdmbmNfcHlBY1c4M2hsWTdock4yTVVJMmMtNkRXWFdXZWFlUnkwM3FrdzdzNXlYT3NVOWRFcUQ2cEJISUtIaVVvazRZSEI5Q2pBQVhfZUtDbWJwQ2dycUpwa0lVcmM3c2w4YzRoYlBpTGNpV3I0aWd5?oc=5",
+        "source": "Analytics India Magazine",
+        "published": "Tue, 15 Dec 2026 09:30:00 GMT"
       },
       {
-        "title": "Tech Layoffs Mount as AI-Driven Job Cuts Hit Before the Holidays",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RZTFWY19maTVQUnh3b2VlWGFUYS1rWkRnMTY3RHpGUmdBRGNVT01yYnY2bUh6ZXFhYXI0U0RIZENjc3MxOVFYUG52dkFBZWhtVkx4c1hMdExiRE1qODBWNDlrVGRRc3FGUlZpRTFyR094VW1kalpkTg?oc=5",
-        "source": "Design News",
-        "published": "Thu, 17 Dec 2026 21:19:07 GMT"
+        "title": "Tech is booming. Its laid-off workers are scrambling",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYlJXRzRXS3d2QV9mODlDblZHNTZyRWF3VldPUWc0YWN3TnVWVXh4MzFlT2hNR3RhZE5fVjhjcmRsakEwdG8wZDRuUGhuaDRrY1lkaFV4X3lMakZTZlpZRHI0c1RjUW5Qdm1qa1pUZWRtTkkyMERTdkZEejZXOEdvQzQ0TUEtNEE?oc=5",
+        "source": "The Guardian",
+        "published": "Wed, 16 Dec 2026 17:00:00 GMT"
       },
       {
         "title": "Tech layoffs 2026: Companies fired less in India this year & lesser with silencer on",
@@ -79,28 +79,16 @@
     ],
     "placements": [
       {
-        "title": "Fresher hiring shifts towards GCCs as IT cos’ hiring stays flat",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYXE0eFhGRXNGblk2clNxZ0tiM00ySmdqbEZhMURqVVVEdElMX3MyWWFKV01xcVdUWV93MEJzYmhMUGw1cTV4ODUtbFc0am9MZHRBXzI4NFdBOUY3M09XZGhkQWRzbXplb1ZGajNYajkyanBlYU1IRFB1RS1MX1gxZXhDRFZ4U1EyazJDNUJLT0JPSjZKbVhiSXZCR1ZUdzFQRzFOS19CdGNiTW9DRU1NRVRyUnFzWEZuTG1KR1J5eFE1WC1rRENJLXVPdklER1BmSGVBX2dsX0lKcUp2M3JyRnNn0gHnAUFVX3lxTE1uUHZJbF9kaGpsSUN3YTI1dVUxN1FDY0h0dkVRUkZnbVpCY3hjeFMtRVprUWRwTmtCSkpiWkZJazB4MTdSQlREWDRhOG1nUVJNZkdLb3J1RXJ0enNPa2N1UV9yVDdra0tSeEhXS0xMd2RTYVVrb0MtdE1DRUJ6WnRWOWNYakxSaHJZMV9hU0FNY0dCaUNJSGRGWWpndTZza1BwaUlhTE9hZnhiUG82SGlheDJCVnNYcFZPT0VmOVhFa043a2FBSFMyTks1Z2p1dXh6WHdJU3RkUldibGVqRHpXZ2RfZzJaQQ?oc=5",
-        "source": "The Times of India",
-        "published": "Tue, 15 Dec 2026 22:59:00 GMT"
-      },
-      {
         "title": "India's Engineering Students Face A 'Claude-Created Problem' As Campus Placements Slow",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTGNXWVlNMF9SQVV6VUxpRUsyS0V4c0lBWHhmRUxiOHBVN3Z5d21iclI0bWhaM2pZdFQtRlowY1k2WFNTbl9pUG9mZDQyQnpVZ3kxQm91SnpSLVpBbmpwcmw3dVlOX2NlTnpxMHFZWW9OU1phM1VOQm0zNW9mTHJ2QnNHTERNbVhTYXhuZHcxaWhfc1ZUcWoya2l4Ym16UUw2cVFlZGswSzdmUlNUclJnUkNlaGVZNW8wa0FtajdrcGpETVpINGVfLTNLZ3NiT2J10gHWAUFVX3lxTE5kSzc1b1l0RUVaTVVpRjdhakZBaTRmMWpUYW11SGV2WldPUjlFVUtrbUJhc3hwd1l6dVZjdGQ5ZTR4a09mVjdOX0I4Vk95cGJoNU1jaTdMZUhjX2V5WkJ2aU5KbXlNNUxZWXZoaHl0Z1lON1BOLTRhWDJSVnk1TVdqMnB4TC1pS1FFd0hySE9VQ1c0VUR6VzBadWpGTnBQUFdSSE9HMnY4U2Zpc2tNTUlKODBGQVYxcmZHdGtPSWhwRGNfbzRHNHVhRVB3ZkRGdVotaVNPYXc?oc=5",
         "source": "Livemint",
         "published": "Wed, 16 Dec 2026 19:49:15 GMT"
       },
       {
-        "title": "Accenture withdraws 80 IIT job offers over suspected cheating, 50 students affected",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWjN6d1g1al9veFRsaTRZcmgxZWtxbHJwR0pFamdqRlZzdzdzYmdqSVVMdGp5MXZpcjhxRnE3NGlnc2Zxc25paFg3cE1HbGtIQmhiWThxWHNVOURBR0RWMHdXTnByMGlxdDZtZFdQOVFZQnV6U3J4VndnckpFYjh2eXZVQ0RBUWtubFlrNUdVWlFkYTU2UzNPT3Y2aWR5Rm45ZTlzTng4QXpKWEM1MjJlbEVkUzh1cVlOdVBqaTdJTkRPcFV4RVlkOU40cGRYcUR3MW5Qci1nZ9IB3AFBVV95cUxQOXRfbTdXV1BreU9yeFd2WDRteGNZVENDTnRoSnRkS0F4UzZ0ZFRYQjZUOExrSDhpV1JYSVNJenEzdFFXaGtFbll5UGFWREw0Z09Nb0Q1ZC1NMEtERWNpQ0FlSVJpTWVtTV8tUHlzeGVaTGRFRlJqeWhKMVpzTUtXTmNfNzBicms2Njk4SnE3d1laMU1vMzREQy1nX2tnRzBmSHZTdmlKV3lNOUlVUENhdGozeGcxMXBGZVBlS0xLZ0wtQnI3R3p6WGl5WjlxVW5Jb1JPZHBGRjFwbEVs?oc=5",
-        "source": "India Today",
-        "published": "Mon, 14 Dec 2026 04:34:21 GMT"
-      },
-      {
-        "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
-        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNVctS3NleXhKa3hFSmttc191Rlh3dThxWjY0ajFONld3MzFNWFhyZWdtcGpEdHpab0pDb1I2b1ByMkFzTFd2S0trS0hiN3pLNElUTHZwZjdFLXVGZEdyTjgwRW1hMXZ2aDh5dTNnaThaaXdMUE5Qb0JGampxLVhzcGk5Z3IzWEI2aEt4eW9SanhHeEh0QzRrbHVzTEtKN0pLeTRzdkxsUXpCcjhjV2VUcFpFVlZ0TmxlcHIwTzZXNFhqS3RoNWtNaWIzWERoaDJYYXRwd3JUaDhPREo0TE5JR3lld2hYN1ZOUlZqalZ6VVIzTlhZNllWeXRwU3FHUnVqRmw4X0lhdWFSaGdjQzlGZTVDNDA?oc=5",
-        "source": "Education Times",
-        "published": "Thu, 10 Dec 2026 12:47:00 GMT"
+        "title": "Accenture's hiring reversal hits 50-plus IIT students selected for Rs 22-23 lakh jobs; IITs scramble to f",
+        "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNR3NyVEhCemM3U2pWMzU3cmI2cHpSTUotLXNqYnhBcERsc2FNRVVFY0ZDNXc3ejlmUVdwR0lTbWJGT3NFVVQ5b09pc1FzdDJWd0xIQ0xsbjI0b2FYZDZzaUtGOWUxdUVzOUdiM2ppUUEyakw1U2FLa21ZZFVBc21iRTZOXzdGRWpmR0RWQVZ0eVR0azdsWkJZNzFFb1hnaDBBcE9RT2NQTGJFUmRaZEc1SXlxWGwxbVdVdVNGcVNNTmRNajduNUVITnBFMnlhbk11R04zdW5wT0R2M3laQXZSTThpenRkc3VzaVo1a0hxSDdfUUtmX25Ra1FNbFV1QXFKR1ZwdWdFZ2haaWhiZDFGdVJCd1Utc1hJbHpOdnZ6dVg0UEQydUlZNU9zX2NScFNuVUJxSGxOSGhmY2tRTk1YdEplT1B5OC1kZGFNbGNlaFdQdmd5N0hzalA4ZHVOQXJfTEdIeTBETGtNd2ZtNTFELUJOMmNnRlZjYkZ5M1A1R1VoclJQeElCLWpGSHkxSnNiajBKeXJ5c0FRd3lTODhLTVpkTGNJbmZEYVRBbmtPc3lZZF9mb0R0aWRZNXpVNTV4NXNqeU9GQ1R3LTTSAdADQVVfeXFMTkQ2SjZzczVQV0dTdGhtNGVqdG16Z0Q0QjBmb1JvdDQxRWZPa2I4a2dxZThnSXJLMGVvbEJ1Zk1TYTQ1Wjl3NWdvdm9pTDZMTG82VDRNSXFCTFB6Y0hOZ2V0aU5QM2o2WUJYLVRsUlhBOXRQSVdTZWxnWHFfLUhUTkpmdXlvYlJneHBpNzFkZ3h5RkJsWDNHR09NTjJuRER0c0dyZ0FHb04tcFJ6UjlKT0M2VDdaWTZpV0JCVFdvd3Rzc293VjlDSnY2dkY4eGN6d3c4MDdOdVFKbnp2WElFbTNoUkpOUkNWQjJwdXU5MVhZbTVmUXV3bGVPRW1PQTA2My1UeGJIRFBOWU5td01MdDdkbHNCQ29HQWJ0ckp2anJuaW5oRFdsb1ZIZUUzcWRWUFUyM1M5RVRhYVZ1THFULXZxUFJtYWdpcm1yX2RRTS1OcnRxRUZDTWZfOW1LRlJicG9UZERyZUxRTXBteVJ6QVRhM3E2MVR3b3Z5U0dVZGRWU0R5VlpQSEpiREpxd1pLbGNBY25KeEN2aEZWZXpHM1ctdmo2YkpCU2hrc08wM1dqMzQ2XzlGdXI2LXRaWlJ3MzFkazIySUg2UXNwNy1CMHE?oc=5",
+        "source": "The Times of India",
+        "published": "Wed, 16 Dec 2026 09:38:00 GMT"
       },
       {
         "title": "India’s campus talent landscape pivots to skill-based hiring as 86 percent of employers adopt AI in recruitment: Deloitte India",
@@ -109,56 +97,74 @@
         "published": "Thu, 27 Aug 2026 10:34:01 GMT"
       },
       {
-        "title": "AI is changing campus placements, even at IITs: Which jobs are disappearing and which are emerging",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdHFTX2dZWmVrbEpVN2VVZ1pOWE1lZkVwUlRaYkNxY19kM0tLV2ZpTEQ2Z0lvSk1uYkdEc2tKeFJabFBNUXVPQ1M5ZVlVR21RREtkdFg1cEI0dEd5RFpaR1JOS3JIRURzaF9QY2NKYlBTb0FJc183NU9nZ2szdk1LUFA4UEpqSnV3UExPcDRWUWlhckp6YTRFN0x6ejR4bUhtVGg3X0E0OU50cUZnX1NXMDdPd1BadlJMX2pyN3d0TXNfMnBKWlk3cDlvc1ZMVkRReURzd0dQV0dvUDBp0gHiAUFVX3lxTE5MSlVMbXhFaHh4X3o0QXQySXhFSGVUUGdmYTc3eTdVWXlMaTFKZ0N2dWxPN3JtdEZySjAtTXBaOUNybmFnQ1FwdzBPZ2xGUjNIY3NYY0I3NEdUUjdtQjg2Mk94MkliYUphWnR0d1dlSzFjbFFZeHBkandidlFQbU9pWW5xelVQd3V6Ul9RTEJZOFpYNVUxcXhRX3lQSHpvLXFEWVNpblNjWXgxUnFJR2F3MEs4T0RmbzFrOWNUNll2MjllTmNSWGxfRHpObXdMUWNidE5ESndENnQzUlFQLWFrZlE?oc=5",
-        "source": "CNBC TV18",
-        "published": "Fri, 11 Dec 2026 15:11:14 GMT"
+        "title": "IITs question Accenture over withdrawn campus offers, consider action",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSkdDazRCR2JGNmZUMmxxQ3lkekFWYVFmM1RDcHZXNV9RZ2M3eWdHMnNpTEdVd19VM196RFhrUWlEYmN1WDFzQTloMm5PM25CY25pSlZvYVJGMEF4aVZLN3pKcXZvUFhCT2lYVzhQaWFibzBHRDdJYlB3YjFDWFprc0RJMzJDeGhKSWlGekVDd3RPaFNOamdHYUJOS1R0YnJ0aUo3Z1ZKdGcwZWFneEFDcktOYmplZGR5Y2lJSFF6Q3lKNkwtVUNGU2k4WGdLcTNILThEQnI2TjVITnVOMXJ2TXM3M0xwaTZtbHFF0gHwAUFVX3lxTFA5VEdsTzhTa2R1bE16VjhvUDVwbDNiV2d3QThoUm9RRHRWYmRSM0RORk5sVTQ5Q3JyUHNJNE5yYUdKVTJtWjdVZWZwSHBOTVo3Z096WHhpOTFWVjRQRVc0YUthTWpEbmRGY2VOamNQMmFBa2tPRWhlc3BIWlAwc0VLeFBqandrNUJjd2piMHpiVEZ2RXhCT0xzOENUSXMzVWtKdWYtQlQ0UTRFM2NtTURzdUZqZzdOMjJlRjRqX1BHcmVfQ1BTblVQQ25jQkdfdVphcmd5cnBIUGNaTVMzSzZOaEF3MVMtRDN6ZVFlT1ZtTw?oc=5",
+        "source": "India Today",
+        "published": "Tue, 15 Dec 2026 03:39:32 GMT"
+      },
+      {
+        "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
+        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNVctS3NleXhKa3hFSmttc191Rlh3dThxWjY0ajFONld3MzFNWFhyZWdtcGpEdHpab0pDb1I2b1ByMkFzTFd2S0trS0hiN3pLNElUTHZwZjdFLXVGZEdyTjgwRW1hMXZ2aDh5dTNnaThaaXdMUE5Qb0JGampxLVhzcGk5Z3IzWEI2aEt4eW9SanhHeEh0QzRrbHVzTEtKN0pLeTRzdkxsUXpCcjhjV2VUcFpFVlZ0TmxlcHIwTzZXNFhqS3RoNWtNaWIzWERoaDJYYXRwd3JUaDhPREo0TE5JR3lld2hYN1ZOUlZqalZ6VVIzTlhZNllWeXRwU3FHUnVqRmw4X0lhdWFSaGdjQzlGZTVDNDA?oc=5",
+        "source": "Education Times",
+        "published": "Thu, 10 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Is Coding No Longer Enough in India? AI Eats Into Campus Placements As IT Hirings Take A Hit",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcUJGMUJ2VE9NR3hIbmVBVV93SURkTUp6cnpJTkh4TXIxWG9hOUwwTnR5a3p1a2hZQmZkRHhIdUpFYUFqLUNmckM4bThTQlRSb3c2TE12OXplbUI1dENCMnFpWmZ0Rlo2UUU0UUdqRFp1aDlxT09TanFGcVVTYm1CdWJJUXJXVWR1QWkzcVZEdmpXU245LVpwenNIbW5CaW1vTVFEUlI3Z01CMXNGQXBKMFpQYlNkeHBxLXllbzVTZWRoMUlpekd2MmtJV29abW5OMzNJ?oc=5",
+        "source": "NDTV Profit",
+        "published": "Wed, 25 Nov 2026 08:00:00 GMT"
       }
     ],
     "india": [
       {
-        "title": "\"Surya Ast, Punjab CM Mast\": Anurag Thakur's 'Alcohol' Jibe At Bhagwant Mann",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWVZnVW03OFl6U1JPZzRpV0tZSUQ3SThneXdSVmNidUdqUGhZS2tXcmlxOTNRWW04ZEotd2FHeHVBczE5RzJVN0RJZzFFMXUxVGtiYm9sREhRX1BBNnNVa2g2SVRZbG9GWWZOYW4waFVPTHIwbzNRM3pzYTQ5aGdhcDNweHl6dndoYlJXUHJMRE9LUXA5YzBZMlVmMnVmUjcwai1fYU54bVp0aUVuY0Vn?oc=5",
-        "source": "NDTV",
-        "published": "Fri, 18 Dec 2026 07:41:14 GMT"
+        "title": "Starbucks faces racism complaint in Ireland after barista writes 'India' on cup",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMkhHVVNfSnBaXzZ5OFI0NC1mMHVWbVV5NW9IclUyTXFoWXZ1MUxqTWoxcmJ1X3o2TUNCZ3NRWFI4OE9RZFJTWHJxcDQyUVNvWEdzMGw2VEhLQ3RRcU4tdDFxbG5KUlIzemtsRXVMTkVKNXpfalNQT3k0RGNaRFhfajVwTUh0OTJuVFhjSWpHN2FSeUgxZk93Tm9KM2o3ZzEyZlotRUFzeHRUb004ZFRqTHRtLWsxWVpUcV9mNDlLQko5ajdjYTNsNjdRdXVVY2U3LWdyZzA5em5Id9IB3wFBVV95cUxPWVM0d2kya0xSWEwtSWZ0bzBxQ3VqVmhJbzBNa3dqcnpEWDlVV3h5eHlnSjRPc3lLbmFwd25XTEY4M2VQMktnSTJBRG5USUpkbzNaRE81LWItNEoxdjRGY1VTUkdIQ1BrQjU3Z1NOM0R0R1FodHN5cDZoLWhxZnh1eGdnMllsNWVxbnB0MjFFN2pYV0xMQmIwZEcwZ0ZqOVU3UnBjU2xoYWFfX3V3YVYwT0dYX2Nsc3c0VkFIYVZ3a2JidklPbF9Ncmt5bHo3NFNjZ3lKY3ZvT2pnUkZ2ZkZr?oc=5",
+        "source": "India Today",
+        "published": "Sat, 19 Dec 2026 04:50:13 GMT"
       },
       {
-        "title": "Breaking News Live December 18: 'Rahul is spreading lies'; Goyal clarifies on trade deals inked with Canada, EU & US",
+        "title": "India News Live Updates, 18 December 2026 | PM Modi speaks to new Israeli Prime Minister Gadi Eisenkot, congratulates him for taking charge",
+        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYXhRNVVRYjVEOUUxWGU1N1BkMzBRRGFDdU05allPbEQ1anBaV005eGpCVUdTLWI4R251WTVibURYR0hPcE9pd0FlMUFxcjFkS0MwSFJaV1ZMX2hNMVgtMTUwR3pRcUhUVFRJTFgzTlFEZ0Z6MmVOSGF0dUFuMmUxeXNKdUpRV0dRVkd2UFFFeXFRVWJkOHBlcnllYVlHeEFqV05hb21UQS1GNlVIR3U4V1FUVHh5Sm9MVUhPVTRRaV9zWXN6VGIzM2t3cVRBRnR4M2JhT1FXT2pKN1NWazA2TEZ4T2tfWEZtMWZCUnFkTDQ1eU5NSDBVX0pzQWxsZFBQc19VWWF30gGMAkFVX3lxTE5DMEZWcFI0SnBrcFRHTDlQRmQtU1Q3VFFoUm5TM1ZNQ0FhTHBqRnRVSjNGMmlRdDB4SzBDYlhSVEt3RmY4YjRyT1RPRGVQNlhtVFpTRkJkRklrSE1oZzJCYmt1UlZhaWx0djYwQUxoNGp4cDBaXzlyWDNUQmpnbE00ODltZS0taDZGS0tMbXB6WVFMaUdnWUhGUmRJVS11ajhiQmlCVURnX0pzUTBZYUVUY0E0dEMyQ01DZGVkUTN3QTBEUmRmaUUzYTZKSEJpZ3FQc2hWdWxPNlh0MUttajVGb1JLV1VTdEJicWlaWHlfVmRUWUd4OWZxZmI1UFNhZmsxZDU2ZmFQb0dnSWY?oc=5",
+        "source": "The Indian Express",
+        "published": "Fri, 18 Dec 2026 13:28:07 GMT"
+      },
+      {
+        "title": "Breaking News Live December 18: Piyush Goyal says India’s EU trade pact gives industry an edge over China",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGpJeWE3Q2tJUFlxUHRKTmxnNDJHeXNzc2NaVmNBa3l2U20zVG1DckotSnNuaHFyS0czTXhwdU5rZDNLU0FyVi1SMjZGRzBmdkIxTW5PNTVXRmJ1UHdYV29Hb240Y3Z4WXdEYS1JbnNlSXlXRGV6VGRZa3ZtOVlaZVFwMHZEa0VJb2t2TWc3dHo3YjNjaG5mTnRWN19TUFNNemtic1oyazNIMzhzYk1IRzFiSmtnM2_SAbwBQVVfeXFMTnBiby1LUlpnSjBBT1VFd1BCVEprTlI5cmVrRkJCYnN0c0hZNUlQVDVXUHJUOE96ZnpaODN2MW5FUnBkNmpSRHZXRFdYZ3I1YlpUblNEak1PX1FGSTdud3hicEN2VkZvakl2NWlrRGpteUJMZktwSW5WZ1FmeUUyODRmTnZhU19IUEdzV3VuOU1GWHhxTUNJc21BUjc3WGlPYnplNk1VZFpoWDZ6MWpjenhWQzJCMV9yOU9TVE4?oc=5",
         "source": "The Times of India",
-        "published": "Fri, 18 Dec 2026 09:02:55 GMT"
+        "published": "Fri, 18 Dec 2026 16:04:06 GMT"
       },
       {
-        "title": "No Supreme Court relief for Congress’s Pawan Khera in case over PM Modi remarks",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNd2E1T1FVRWNiY2tyNEJ5eVlpeTdaZTJMa29PRTIwWFFVQXlETjhSUWtPUlhUeWs5bXhIVVZfZ3JISzgzenlNNDdwOTdUMWJ5aTZVb0tweVhwTEw0dlVtOWdUVW5tMTR3V1BvcXgwWUs1U2MwMGkySkNEX0lEc21ocHNjMThnZ3dDX242bWJ4U1QwVFZ1WGcyUzZNUjZGUUVPbF9FZXp4Y1dEOUs3SU5uV3RCeVNIZU04bVlkUWplNjRpM2FzOGRWNnBGUFR1YUIzTGZVZGRTd1lhMEVhbzBMaXdPN2s1Y0VaWF9FWkVB?oc=5",
-        "source": "The Indian Express",
-        "published": "Fri, 18 Dec 2026 05:26:57 GMT"
-      },
-      {
-        "title": "Bangladesh PM Tarique Rahman could visit India in new year, says Dhaka amid strained ties",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX3M0ajRCY01OaWt3OU5IVFRvcThsQ0ZqMWloVF95azJLeEFZeHJwdnFiNUhtcl9DWndqSWtwdnhmU29uZFJXVEVoVURISXg0aVJSb1pmaWFzdk91cVlUenNlRFdpUmZkUjh0RDQyYzNjWVktT2ZoWENuOW0yZkFmWUpkRENTM3l3bWVLN3lvS25OTXRGdE9hWmtQV3E0SzI5WHhQQVZSN2ZTdGRwNWFpLVMzRUtWaVd3Ri00U1JjTmVrajVMdjVwZnIzSFlEZkRSYkttMzhVOUFrZkU5Mk1sN0RZNU55Tl910gHuAUFVX3lxTE4td2MyUUhhMXZmZnpocW50elFUdlF5dTNhcE81a2xwc3FOREFvVnJqc2trdzhvRXk5ZzRCenR2QkxEaUJVbUJQbEh2V1p0U0h3WW5UM2J2V0kybTdTUFJqY1E1VXFhNVBoank3eVQ0NndqYi1ZYUM5dVQ5amIwYUZ6WWc4elRoN3FRUGNrM2g2M1FtYTk5UlZGZmVnRHNTYTFNU1B0QmIybWdrZ1FyM052YUVoOWNtQ1UteG1ERHBMSVU5Qk00SzZxakc0QXQ0VDdLSE5VREczMk9hM3RIREdUeVFzR1pvd29oeEUxR1E?oc=5",
-        "source": "India Today",
-        "published": "Thu, 17 Dec 2026 13:03:08 GMT"
-      },
-      {
-        "title": "Rahul Gandhi's remarks against Sharad Pawar ‘deeply insulting’, dialogue must be held with respect: NCP(SP) | India News",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMXhubEc0RWs5WTl4Vi1ucHFaOEU1Z0ZpYU1DdmJ4Z2kzdzFhbDlwcFpHWDJPZjBBM08zZEFtLTZOVy1pb3o3WHozNmtBbnNoam1ITHBoOXA4bDI3Mnc3WHNVSFJ1ZzR4a2lLbWgwelZIcTg1MTVqMlZsWHhBdHZCUGhSM3lVaFJGMWJUNFhKc0hsYWE5cjAybS1GNTZQUFlydlFGMldCX1FZTEpQSjA1NlBrYkE3dUNPMjBnZW92NFFlRjQ3VjBzdmZqNUFud9IB0wFBVV95cUxQMDJZeUwwSnE3Z04wNG1pRjA2X2liREducnlMQ1lOcGlxRGh5M2p6MDQ4UDZtVHliSG1OT0trZEhzSFlzZEJjOTBNbV9NVlV6ZzNNWW8tRmN2S2s3UXN0RjZoNTd0c3o4TlpfSldZSDlraFV0VFhYX25HV2F0bU96OVpjS0g2Q1ZBc0RmMGplb08tbWU2dFgzbDNPU29FWjVpcjZlMkRZMjFWVTRDXzk5ZnFGOGlENlZMb2NrSGpLZmNocndYaS1VQkRQeml2YjY0NWVR?oc=5",
+        "title": "‘Entitled to passport with only mother’s name’: Saurav Das tells HC amid look out circular; court seeks police response | India News",
+        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOel90XzFIdkpCaVc3Y3F0Ny1FX3Ewdk5BSWZqSVViVmxqZllnSTUyMmpKTjJtcHRUT1Q2VG5jUHliV19jekFYcDk3NlBGQVhMRldOeXFqRHAyczNBczF6TEloYndUY2FwVU0wQ3IzMFF4djhjMTE4T2pYQzJDUXBrNExMR0ZLbXRlRjBhNTZUZEg2SXF1dzRVa0NaVi0xamdTVEFYQmlMNTB3T2RLNW1pSllNSGREbzl3enVCcFFEZm41c1ZfNHlTR1NiOXBRVEw1NzZJQmU1UW9UbndWM0NaemxLV28wTFZPUllpLXY5YTBPUFhwTHFzUjFMU3lIcGlGZmJBS1Awa1dUd9IBjwJBVV95cUxNUnNVWGQzdTZtQV9GMjJOanVaWk55aVBUSjFJVjc5LWpCSGtneXFFVTZuWHRHUWxKNEhlT0ZfVmJNNzVubGtHYXdUREhrMWtFdGYzTmxOei1vMTd0aWRGalBfeWFPLU8zc1Rfd3V6WVA2cnNwUXAyck4wVmh5R1ItSlk5RHZhYmkxQkNnM19wS0o0aGc3OFR5OEFWZFo0YnZzeGN1bll2SlozRjhXMXItdmRXQWswbXZDcWVQajZLQkZMdkxFQnFqNkN4WVFzeVE0WUpvLTd6cmJzM09SWjZjV2VvQ01RZy15SHRFOXJIQW5zRkNuWFZteHFRbzJpMW04VzJNWmllZUk4N3lzTURN?oc=5",
         "source": "Hindustan Times",
-        "published": "Fri, 18 Dec 2026 04:41:14 GMT"
+        "published": "Fri, 18 Dec 2026 11:40:26 GMT"
       },
       {
-        "title": "PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTZtZnowaE9NTE52c2ZTTWFHSnhKdUJEWlJ4YXJZODJMcDJQZFl3SHdSYVZXQ21LX0h2eXFDZnNVQ1FCb0VSTnZNRkNFNU5FeVR0dklzWXdEWFlWOWI0Y1QwLUQxT1pUZDY2azVBRVVCd3FmeFV2ZEhhazY0SE1zZWl5RHZha2ZGWXRJWm85WUZ0OGFJNGRsQjhoQVE3dHNSZU9yTVA5X2djR3JlM0ZObHM1TnrSAbwBQVVfeXFMTmh0aFZFN01rMUE2TG13OFF3T240Ui10anh4ZzVzVTBkd0w1dm5XTVlCMVFVMDdRS2J6S2JOYVJqM1ZrUTBYYWIzdllFNk0xdlVDS1JCb3B3eXBrVndnSE9UT3lBemtZR1BOSFN0QmhlYzQ4dWpjZUZ6TGN5Q2NnaVRTZVU3dXVRY0hvYkpXcVgtbVNGNVdIZXFFREIxbnhBYjJGT0ZvOWI2MUVKRFhnLUdOMnJtWmZrYkhJNDE?oc=5",
-        "source": "NDTV",
-        "published": "Thu, 17 Dec 2026 10:46:00 GMT"
+        "title": "Raped by over 100 men as a child, all Pakistanis, testifies UK grooming gang survivor",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOGRQSnRIY2Z6eVRTZFZFb2dVdlhwak9QZnVZcVR3dzlMTDF4MXNXYXd1Ql94UGhmaHFnR0RhR2FTcE5SWTFsaWdueDBna2NHMmRNNmJVN2pxTGtuc05WSTV3Mk1RTlJSQ2lzaFB3WndTY3JJY0pqM2Y1TnFrWlg5X3NCVm5iVEI4MVhiMmtBaWRocW50eTZDa0xaX0QzaEw0TlZra3lFS1ZhUDhkUWVRaWxZV3lwdkQxVkt6N3NEUzBhRzR4dUxHQ21mNi04TkJ2RkJtSG9kUFA0ZFhlZEU00gHkAUFVX3lxTE1XT01MaHJPd2x0LVdvcWpzNjhwSmZrZEg0WTF5UVZaSmQtTzlxU2tZLVQ1dEhHR2JHMk5vWGF3bWlSQXdzSzl0SFF1QllqOW0wR0tzbENMcElCdUoteHFaUVRaWUlyVEdMeENfaC1mVVdkbzhhVENGMXllMVpCb01WNm5DY0VVbzRGbUFTRDcwY0pvSUJHYkx3cktKY1RnVWxfZ3BZTjNobFBMZUQtVlBrMFM1NGp5T2FqRGlOeXFLQXN4b0Z5T28zZXhjZ3hRS1Z4VG9GTzExNktHdkZTRUtRdHZQLQ?oc=5",
+        "source": "India Today",
+        "published": "Fri, 18 Dec 2026 08:24:38 GMT"
+      },
+      {
+        "title": "Indian-origin Google AI safety lead quits, warns industry risks an AI Chernobyl",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcks0Y1JFbjNBMlM1ZlpjSDdGQ1pjb2ZEZWZfRTVDRERGNUpzVzJDOWlWUXktQ1huTlBMWFJaSVZnV2RJckg3OW5xM3dFNVVFY29iZE1rRjBiMUFldGdWdk5IVDhWalNTVEI1N2xpRHVETU15TDRud3ZJcjhrbXRSMkltLVR0aDh3TldPRGp2LTJKUmlFZC0wSmEzdjZ0cVkxVUNzOFFBaUNVbXlQek00Q3VONHdXNXhyT2czQWNnVTZscnZvMnkxb0VQWVNXUDlHNjNRWFFOZVdVUThuRmfSAeMBQVVfeXFMTmhXNGNlcnFWSTdOYXcxdjRnSWhiOV9VZlg3dVhHNm5CZ1VzdVFZSFd5T3R1Q2paZ2VLN1FqSTZsa2c3VGpEYWpUOXMzZTQtdE10VmFNUmR0SXN0VFltYjZuaFJKc3ZCeHdkTk15N09lV1hHRUwwNnZEcmw5dW5vRGdYUm1EVEszSndwdEpEUU9saDVRMUd5RjU0TWQ1WTF4RjFMMi10N3Q3dUw4RXFja19nN0t0cFhrakIzaHFONExFZFVLdWhzTjY4NExMSHVFTEFXYTBXRUxpcXJvWktCVm1NRkU?oc=5",
+        "source": "India Today",
+        "published": "Sat, 19 Dec 2026 05:35:46 GMT"
       }
     ],
     "sports": [
       {
-        "title": "“A parent would attach a child’s right to be loved”: How Andre Agassi and Steffi Graf chose their childre",
-        "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQV1ZZSkFUR2hBeDQ2WGp1WG1Nd2lwckgyZkVIanUzYnhaTXNFMEx0bHJPR0l5c3lScDU4b01IQkV5c3pIamlDUGpLVGV4VWRIUEhrSGh5QTNHclZfSktSOWdnc1psV2JFSGF0SmRXQ2dnZnBod014SDZMeGFZY085WklaalJ3UE1Wd2p0VU5adWY2blVkakxRdkR6TkV3T1RNUWNLMGYyNW9mbEdlUFVpREJxZGE0NHIxOHpPVVJZU0xKTlVOaDZJZUhybERVQm0wR2wwbDg5dnNEWEU1VWI1Y3FmRVBqWEtEaTU4QXVNZUkzN2Zua1E3WnN2WWRuYi1FbTU1MlNIOEJoS3hHY0lPc2pGeVQ3ZGQ2OWFqM05GX2xrLXZXZmJROHI4OElDSzhVd1ZBTHJfTDZKdk9uYlBNNlpMTFZHT3RBTXpJc1RqUzdkOWpGaWhrRDlRY2U5UXJXVDFmSjJkOWhkNnVWcGFtSjIyd1J0NXVS0gH-AkFVX3lxTFB4d1FraHpKUGRQVUVTVEFzR3AyNnI3YUpkSEFCa1JtRmh3Mm9VeUpENGdDaVNtNmJQbXh4clltWllHOWVzYzRJMkFwWnM2VlNRZUR3N1VkeFh2cWY4VU5wT3AxX2d6VEV4UjBXb0lXdlJOR3ZvcmJnTVBFVDBmQy1qQVZLdDFTNnhoNHZiR0xtWkRCdlJhM3RVMmlkXzdCdkMzQUE0QlJnS242TktuMDlmdEdCYVVqd2FRQlpmY0hpOEExbXRKbE5jNnJKT3VuMTR2X3BUVnBDSDQyeDhJSXFqRnVwOWZsQ0V5TkRWMWZ0YXpFSDhJX3U0Z3ZOdEdoRlVobHZ0eXVNeHVqV1BJOEQ2aWJfekVyUHF5eDVvcll0WmlWejR3Ukw2bERrYXFTV2tnQWFWNlBKRnR6Z0ZKeFpLVFFtc1E3dDBvbi1BYUZ3WkFWWjRNNllWLUZoZTVSQ001UDlISE1Xcmdvd183NUxjS3VsU0NSS2hiaHd0SHc?oc=5",
-        "source": "The Times of India",
-        "published": "Fri, 18 Dec 2026 01:12:00 GMT"
+        "title": "NAKAPAGPASA NA NG PHOTO DUMP 📸😄\n\nLOOK: World No. 15 tennis star Alex Eala gives fans a glimpse into her life as she shares a collection of photos on social media.\n\n“This could have been an email,” the tennis star captioned.\n\nCourtesy: Alex Eala/Instagram\n\nVisit gmanetwork.com/news for more updates.",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSmJpOGNTUC04dWJ2NHN1RTRWNWFYcUhyRXRRY0RDd09zeFBzN0MxX1IzYURNZU1OYmdoVWUtbFZPalFLcl9WakFfSmJfcENoY2VwYlJVdktiYTZUTEZSUUhUb2h3ZEFvMkJaVWE2UTMtTTh0VHdXX1l2M2JxWGxadUZJdlBCbGt5MDRRallMclpXM0I3NW1BNWQ0T3doZjBiRHBmVzR4N0xfMERVb0pWX3FYSUVGeHgyT0NvUktqT1ZHT2lvUUpwNGlJb1NKWUhlRWRN?oc=5",
+        "source": "Facebook",
+        "published": "Sat, 19 Dec 2026 07:30:20 GMT"
+      },
+      {
+        "title": "Tennis player banned for 18 years for fixing three matches, attempting to corrupt others",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmZYWTlmNnVfU1ZwVDB2bDdTdk9PRVdaZktVTE9hUlB0VTBkM0hjRGJtZUI4ak1FcFljNGRHVUtBZHJ0ZXhZeTFYNVNuWUFobllUdTdDZ1pseF8tbDlYdXU0TFljN3doeUk2T3AtTGpyMEtoQ1locE9ETUdTVmZ4eHNWNW9RWHNYTXBrN1F3d0h6UFli?oc=5",
+        "source": "The New York Times",
+        "published": "Fri, 18 Dec 2026 16:49:11 GMT"
       },
       {
         "title": "My son’s tennis recruitment showed me why US college sports need a cap on international players | Tim Joyce",
@@ -167,16 +173,10 @@
         "published": "Thu, 17 Dec 2026 09:00:00 GMT"
       },
       {
-        "title": "Daniil Medvedev shares the major rule change he wants for tennis that would make it similar to Formula One",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcXFnZUlSeVk3NUNvanhxd2dkU3RhTGJBNHVJdFY2NGdCcjZIc0l2ejZfeThkaW0yLW5uNWdrS2J0cVRwR2Y2cXBybC1WM3ZjUWRPQmd5VFBkd0lnS3IzbzMxR3UxUnpFRTVqQmFOVmlhei16Y3VUZExLT25pX0tlQmFoVmRTUmkySzdqaDBWQ0FYWlV1?oc=5",
-        "source": "Tennis365",
-        "published": "Thu, 17 Dec 2026 17:07:57 GMT"
-      },
-      {
-        "title": "Ons Jabeur shares her one hope for 2027 as she returns to tennis after giving birth",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcVBVdlJfWjltUjE1ZEFWeFRtc2JTaU5CZEpiZ0FXQWJmSlZCOVFydnU4aXpjTkxjelg3MlJTOFd0NGs4MGV2ZWh2M29IVTNQb05pVmlsOE9yRUEtNVVnbWZzbFpLX1FRVENWbGk2V0daS3l4Y1pCSVBldGtiVUV3VVEyRTRIMGtY?oc=5",
+        "title": "Daniil Medvedev appeals for change in tennis as he calls current situation ‘not normal’",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KQk9lUmI1NnRnNjhja3AxWERQQnUzMnAzWnFnUjA1aWotaVRhM0dzTW1pczlwVWxfN19XMjFkSDhRZlNvSnFrcGZyN1RoSjA3SFQ3cklyb21fRTJWYlYwSnRjMDZkd3owRFZZa1lZSkh4bVI0aWtiMV9PcTVyOWRjM0JqWXlNam1pQjd6dmkyNWNjTV9Kbg?oc=5",
         "source": "Yahoo Sports",
-        "published": "Thu, 17 Dec 2026 20:00:00 GMT"
+        "published": "Fri, 18 Dec 2026 17:00:00 GMT"
       },
       {
         "title": "Tennis match-fixing: Ex-Croatian chief Jovanoski banned for 18 years",
@@ -185,10 +185,10 @@
         "published": "Wed, 16 Dec 2026 06:02:35 GMT"
       },
       {
-        "title": "Andy Murray and Roger Federer return to action for Stan Wawrinka's farewell exhibition event on Sky Sports",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOU5RRkNBSVZYOVA0OUc0QklNc3lMVzJRWlJoZTdkb0x5T3pQTFJla3BiT0NVektaMnBHSlJvSUNuTzd4c0l5YnF5VGliWFhvMERveng4YW0yVENaXzBmWGxPSlpybDROanVYVnl1THlSbjYwQWpSbGxGWk93XzBzdFVoZFJkSEVWbm10UXR3Vkk5UG1RMVkyUXM3eEFZaWEtaHFYaHBUdU8yMmtyOVFMRXhFaEJIRlpzQU9zQ0dxbmFNX19oR3VDMjJMNzg1UFJhRjNSSm5EbU5EV0lZMjhSdzhHM2RjSHc?oc=5",
-        "source": "Sky Sports",
-        "published": "Wed, 16 Dec 2026 11:30:38 GMT"
+        "title": "Daniil Medvedev shares the major rule change he wants for tennis that would make it similar to Formula One",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcXFnZUlSeVk3NUNvanhxd2dkU3RhTGJBNHVJdFY2NGdCcjZIc0l2ejZfeThkaW0yLW5uNWdrS2J0cVRwR2Y2cXBybC1WM3ZjUWRPQmd5VFBkd0lnS3IzbzMxR3UxUnpFRTVqQmFOVmlhei16Y3VUZExLT25pX0tlQmFoVmRTUmkySzdqaDBWQ0FYWlV1?oc=5",
+        "source": "Tennis365",
+        "published": "Thu, 17 Dec 2026 17:07:57 GMT"
       }
     ]
   }
