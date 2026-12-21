@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-20T09:01:27.164225+00:00",
+  "generated_at": "2026-12-21T10:07:37.025515+00:00",
   "categories": {
     "affairs": [
+      {
+        "title": "IndiGo's VC arm invests in an agentic AI company to enhance airline's operational efficiency",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOVHhESnR1Q0ZhZ1NpZUZpZWN2em8yaXRlc0ZZOXRtV194RzdzODhzcFc5NG9zYWx3SEhVdjJSRHlMN2syMWl5aEE1R0ZiTlpLY2R3cFIwT0h4VGpEeDlvdjFHU3ozRnJSM1VxSURuQk95dUhoN3FHM2h0LXV2Ul9JZjJfZXNaVVh4MHpmNEVVVU1KQ3BhWUZEU2tlUE9oRS1zdEpXSHlTX0F2M0VhSXBfbzRPRmMzWVhOUTR4NVpXSmJTUVZ6Y0haXzRvUGVFel9EbHVyblN5OVhzOXFKeEZmenRWTGxJbVBwWF9xVmhNRWJOQTFrRkJxR2tDdXdkbjcwdEoyME8ydnlsRC1fOEVF0gGUAkFVX3lxTE80Sks3UnpkOEJUcGgyZE1qa2dsNXdwaUlsYjQ2dTM3QmhjUk1LWXdtSWtNVk1MdFdUUHliOGRIZ1ItUnJseHRFdnZ6RG1IVThBNmlpQmJHaWxfV25zd0hCelNYUWg3MkRLZG16LUhJMFRpaUptbXlmdFN6bWZTSVhwajBqbmhKNHYwMXlObEJHaVNRUTBpQnk4dEdDbm9SMk0ydy0yMHJmX0dHanpMRDVZMm5SakdaUFFHYmlVZFNEOXNUSHhtNGJ2aFhCeTFHckgwa3FlMXFuQUMzVnR4d0ZTUUtkd25NRmpKM19KTkhUSkdKbEtXLWpfRFF2OVFrZmp0Z09QS3I4Q3BWbDBSU3A1M1cxcw?oc=5",
+        "source": "The Economic Times",
+        "published": "Mon, 21 Dec 2026 06:03:55 GMT"
+      },
       {
         "title": "Enterprise Agentic Quotient: India's readiness to scale agentic AI",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbTk5eF9jbU5EbzBQWVNFZVplRlFRRnFrVEFQOVJ4QzBieW5MM2l5OEg2RlJzYlNLbnJ2b29hRk1iZFAxSTR3MjNDVkYzMlFMWkVCN29Sa1p3eHQyem5qZFh6X05zOFdsQWs3UW94QWk1NTVNVVY2SmVqdmVuVFR2dA?oc=5",
@@ -9,22 +15,16 @@
         "published": "Tue, 08 Dec 2026 09:52:57 GMT"
       },
       {
+        "title": "SiliconIndia Names Commverse Global Among India's Agentic AI Platform Companies of the Year 2026",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRjlqcy16aXZMNzkxaFdMbFNYZ3ZvUy1zRENTc1FvNDlUdnRzZzExMkhKdzNCNEVjYnZEdzZ1U0QzTkNKaC11RkFaaGV0R2FJZzNlS3ZzZ2RVZ0dyLXRHbGd4T0ExaEFsMWVUWUE3elF3QkZrVTRtb3cxcW5tRDhFeXZDd2dSZjFjQ2ZwaGw1N1pqcm5EQTJYSnk4bThWX09lS0NOUklCUXRZd0VyWlFDZFNZbVQ5U2xJRjdtQnhzRUdpVVd2dXA3WnJiTU5iSnlaak1wcEk4TmdKcFNtUHMxS19hSEsxTmlmY18yMjFXdUl3Zw?oc=5",
+        "source": "Democrat and Chronicle",
+        "published": "Mon, 21 Dec 2026 08:54:20 GMT"
+      },
+      {
         "title": "CGC Landran Inaugurates Agentic AI Lab in Collaboration with Intel India",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXJOOWpXUHdHeEpuTVpzaVlESFhKdW9HaVB4bHRJbk5ZNmtIY25KbWM5Ry1NdkhXVUhVTUhtd2gxQ2VHZHpYYWM2RFFLRVhjNW9NcGVkdDA3a0ZFb2xRcVpLbTZNN2NYNmVlSXhIRTM0U3RFcV9JVE5Gc24tWTNkSjBnV09rS1d6aVp2RkkydXVVaDd5RkJCTHR2YnoyV28?oc=5",
         "source": "Yahoo Finance",
         "published": "Fri, 18 Dec 2026 03:30:00 GMT"
-      },
-      {
-        "title": "‘AI does not replace engineering judgement; it elevates it’: Chethan Seegehalli, Siemens Technology",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYWx0Ym9VaUdBc3dreE1ISWhIM2xTc1p4TTg3N0JQUjlCY2xlUkZiMU00WklBOUtXcDZXYlE2MVRyangxNG8tTWN1YkE3Yzl5TDJKNTBsNUNWeHE2R1pvTTBLS3ZXMzZfMnBpNG1sUnpHbVp0TFdmR1VFLVp1dnRjSXZSa3lTS2ZGX21LTElmTElUNlNzUW1FWmxRbERCUGFQS3hQTDdnUEVWVW11Mkh4VkpvdmJXYkNIc1E?oc=5",
-        "source": "SME Futures",
-        "published": "Sat, 19 Dec 2026 05:53:00 GMT"
-      },
-      {
-        "title": "Voice and Agentic AI Reshape Enterprises",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQQi1teGV3NkpaN1pnUlBuRTVQMmNwb1NaVGU1Mk9xV2w5amJOUmJIMU1iYVlUTWZPUkk3dWJ5dlVwdHJQUE9qYVVUUUdlVHJGU0lVREhfdUVmb2NXZ2xlMDhfbjZnWVFFR2pGVDVfMTY4a1VqeWxYaU9ENA?oc=5",
-        "source": "varindia",
-        "published": "Sat, 19 Dec 2026 16:24:13 GMT"
       },
       {
         "title": "NIELIT and Intel India Organized National Leadership Dialogue and Launched Agentic AI Skilling Programs for Preparing India’s Workforce for the Agentic AI Era",
@@ -39,11 +39,48 @@
         "published": "Sat, 12 Dec 2026 11:06:26 GMT"
       }
     ],
-    "layoffs": [],
+    "layoffs": [
+      {
+        "title": "Is AI Taking Away Jobs? What 2026 Tech Layoffs Reveal About the Future of Work",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUGV5VENGbl9Nd3JfLTFrRTBiQXhBbUdCeEF2ZmM2Wk5IRkxMdkJmNUVuaGprRmtIQVVWR2VDbjdkUjdZQngzM1VHbkdmNVRfa3UzMG5wLWhfT3hsazNzY3pNZGNhbDF5cDNha0F1d3ZLYV9KMjA5Q09wdUZKMHoxUTJiOV9kRHYwUGdiSG1sUnVPOFBhMml3YzU2Sm8zNGJBbE9DSkMzcF95NFVXNFdIMEJwam1CSjFPRnQ3emNYYjgxWUF4TnFHMDdR0gHPAUFVX3lxTE8xZGNwNm40enZsb1ZCc0ppYUs4aEVIZVNVMlkzX1BENkdxaV9IZ3c4TmtEMHdhVVZ6MEpRcXZzTmdzR0dWVGZCak5aUFc4LXJFdnJGVHl1dlNJSlBMWUp2RmtyZnZiMnpZWHE1QVFLWkJJb3R6cXhYblRPN0luYkhzSERwYkFycklsUzZPM2hLVFBCNF9MR2p3Qk5YUGc2SEZSdW5hYzZXZmVoUnZibTBQRTQ3QTJZQkFxVHBWb1h1czZhMFVpTk03SEpGdWhVWQ?oc=5",
+        "source": "ETV Bharat",
+        "published": "Mon, 21 Dec 2026 07:11:47 GMT"
+      },
+      {
+        "title": "Tech Layoffs 2026: A Look At The Biggest Job Cuts Across Oracle, Amazon, Meta And Microsoft",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSXFLaDZSZ01nMzZyTlNOY3hxek1KVV9RRGsydUlnUmNtUzRnQmJsOW1Qd2IxOXpweHdSa3F1cXFVWXQ3NWwyT3owZ1k4LVcwSHdHbWdQOGo4c1YxZnZpd2QtMXhRbE8tMnNrNVNLSnJjTFMxZzE4cUJlUUZ6MDkyOC0xU3FJS01FNjdWOEFna0RmUFFsMFBlV09Yd3ExU2hKd1ZBTlRXeUlSWDhkcFlvOW52MjVTeVRoNWtYSW5GWTk2Zw?oc=5",
+        "source": "Mashable India",
+        "published": "Mon, 21 Dec 2026 07:22:47 GMT"
+      },
+      {
+        "title": "New Layoff Data Show Job Cuts Down 41% So Far This Year",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tRUQ3eGRWZVptRTlGZFB0TlFkS2dtWEZ3Tm4zeDBYeHFOQ1dyUm5nQ2J2TmtNWERob2s5TmlMQVg1aXNFaC1tSk5abVNKOHpsYXQ0bTNRT01ob3Vsb0lqUVNldDJEZWVrMzctdDlhSQ?oc=5",
+        "source": "WSJ",
+        "published": "Sun, 20 Dec 2026 13:34:21 GMT"
+      },
+      {
+        "title": "Year in review: Global tech layoffs cross 165,000 in 2026 amid AI boom",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN2VFbXkyX00yVklXTHZCbUJiR1czTWJZeEZiTWhvVWs3eWVVMGZBSTRQeVN3Yk45OXo4d0tnSXhqaGViVjQ2dTU4WjNkWEhXR0p5V3ZNZDU5cE1PVGNNVjA3T3FZaUFqSzNWaTlYMTRJY2lfajNCUUN4dmtpZUd1eWZqVG55UDN5clM2aTZ1S2o3VlpsRW1kYTFyXzcyNnpKbG50ME4xYXY2ZzlXOWVUU3M4bThuclgwU19UOU50NlVubXJoSnJhVFZ3cVM4RWVaZ2FDStIB2gFBVV95cUxNUlMzd1hoTUF0bldyLUg2elBBblBVZmVfVlRYbm01UHItLXhKc3dhemV6eVVGblFPVDkzamg4Ui1OVUIzelJudFF6aGtmRm1NZk14eElnclpjR0JrYWhsMkNqRGc1VTBpNHdWbzNGWlVtX3U2aURTTFl3cm51NGNRTGNiamJfS3lPdTBORUJmQzVBczM0Ry11ZDZRczVPTDROeHphRFJGMUcxS1p3aHIxcU90S014QVhnUFo2N0hXOHQ3WFhMcXVUcmhPODFBTWVKSUhlc0k1cTJ5QQ?oc=5",
+        "source": "The Economic Times",
+        "published": "Sun, 20 Dec 2026 13:16:11 GMT"
+      },
+      {
+        "title": "Is Trump killing H-1B dream? Why nearly 14,000 Indian tech talent returned home in 2026",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZF85amVHZktDNmFuOWF5S1JJYWk0TEhlSUVoSGVmYmgtbU1BR3RWUWJkRWNod0FERkc2UVlJZ2FkT1RYd1lHTW9BUHUxa21SUk04Sm1fVFFtUW45aGROaTBqTUN6Z25PNURLY3ZNT0lpeTl1T3BzbmxObWdLbjVPUHVic2hfRVB4enpWakZGVkN5WjlBOURocDJ2Unl2RmtYS0ZaNGR4eGZhcW5EbEtaSmdTVHh0QU1JRWVhNE53OWcxejRn0gHKAUFVX3lxTE9fMTJhTFZjbHk2T01XTXRrOUFBVW5rNFJpdkpETVc3eV9XS0Y3UDZ1ZFBpUk1DcVBQR0lSa0NjZTdudGRHS1NvQ1Y4Q21ocnJ5NzZZMGtMVW9DOXZheFM4d3p1VzZ5VVpRQnhyMDRFdUxyR2Q1dkFTekFjUmFHOXdQaWVHT0hLVVJmV1NUSFdMbEZxUzBMZ2RvRGoxc3NUV3Z4MFh3bGtCamdzaHo2NEVkODZTTnZKNlpfN25oUUhJUVUzMnlhXzZqN3c?oc=5",
+        "source": "India Today",
+        "published": "Sun, 20 Dec 2026 13:55:50 GMT"
+      },
+      {
+        "title": "Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVXNQT0NlVHdybUxuTURyN1puQ1NCRklrdjVfVzFZQVhNbnZaVDdGdllfZVc3N1Q1bmRuYlN6REw1ZG9ad0FnUlJQakNwQkd4Vm81RW9VdTlkODZEUFc2Yk4yRWYwQ3RsLXJxd19wZTVNdjRtMWFOR2NBYWR1Y1haclRXOWpzQWpOYXF4YXkwd1hZaXhucWdkOFRXM25XX2lLT0hUN1JsOVN0YkZHaGZBeFFiemFMemdKVTZoWl8zT21ScUJ0WV9yd01qdjFtNDBBc0ZCSFBEMFA5UjRESWFnR3Ntc1Jtbkl1cXdlNFl0TzR3dndSLXlJZWlndmtxcVU?oc=5",
+        "source": "Yahoo Tech",
+        "published": "Fri, 18 Dec 2026 13:03:10 GMT"
+      }
+    ],
     "placements": [
       {
         "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTVF0T28tVTZnTG44NjVjWmxUQzVLVjl6RTRRenVHNnlnLTd6eVBvSTVqWURwdTJZZ0ltOGhZYlh3YzFJN1lNY1dnU0lIeEtXeXU0NEhXMExOV2lscFR6MzNVYWdsUERDNi1GUjZHZC1CUWZNb1BoT1FBU0RKTXBENmZNa0V2ejRJZ0VXMXVsYU4tV0ljT2xKdzRWeW5mUEs4aGQyckp3ajB3WDNPdk5qSjUzQW1jc1kwSjc3WDNVS1VteVRsMmp1NlNBZkNsZmU1WUhmejc2X0c0d9IB3wFBVV95cUxNNno4WHJXNWpqZDlmOGlucTZYNTQ1alQ5SC1vbnIzMnFpTnJNM1hZM00tamtZdkoyNElsQU0tY3dtR1NqNEI4VWlWTUdoRkNCUS1ncHpLeVdqalhaU1pXdl9tc1dPT1F4U1NHS1lZSlpTUFZ4bDdKRUVzRjB2c2tvREZlZFVlN1pCMzRYUmJkYkFqQ3FxS01lYjh3VXFEcjVpWUlsbDNBUVZqSmVlS2J2ZU51ZEJDMXNqaFVibWRUSmNvYkhoOW1jelJaN3UtSmp4bHJmOHU4dXhOaE1GSDJv?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQT3paWUFfOUN1Smp3Mnd1V1hrOUxzT1JmN0dINGlhTEh6Z2ZJWnZVQUZQTEZqVkQ0QXNYWHM3U3Utd0dxTDRiUHdvYV8zOTFqRjE1TzU0RUJsZFR0eGlXQVlPTUNubThhVXFRX1dTelB6U2tMVHJwNHhxZENNa0lyNnRfaVpfckxYWnJvbjVxR2xSY1pOZVJRRkF6SVJsNEFyS01hLWVGU21IQ1o1SjJVcENKUzg1T3FkZjhTeVBBemE5dm9NUnNLcXV2cFplcEFnZmdsQWJ2T1lMV015SUJfYldHMHFvZndnSXBubi0tc3ZXZ0dzS0lvT3BpbFNwNDZkeklQMTVJWnVIV1YtOFNWMFlmbXhuWUl6NDhZNUx2OVJ2VEV2OW1aQ05R0gHfAUFVX3lxTE02ejhYclc1ampkOWY4aW5xNlg1NDVqVDlILW9ucjMycWlOck0zWFkzTS1qa1l2SjI0SWxBTS1jd21HU2o0QjhVaVZNR2hGQ0JRLWdwekt5V2pqWFpTWld2X21zV09PUXhTU0dLWVlKWlNQVnhsN0pFRXNGMHZza29ERmVkVWU3WkIzNFhSYmRiQWpDcXFLTWViOHdVcURyNWlZSWxsM0FRVmpKZWVLYnZlTnVkQkMxc2poVWJtZFRKY29iSGg5bWN6Ulo3dS1KanhscmY4dTh1eE5oTUZIMm8?oc=5",
         "source": "The Times of India",
         "published": "Sat, 19 Dec 2026 09:05:00 GMT"
       },
@@ -60,6 +97,12 @@
         "published": "Thu, 27 Aug 2026 10:34:01 GMT"
       },
       {
+        "title": "India can't afford IIT brand dilution",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVc2TXZfTEhQZU5UOWxhVGd1YWNjMVZ3MmFBMHRoTjJVUXlwcHkzOEFzeTdoV3FGYnBZTUZrTUh4MGNtN2QyUGhJTEJsYkNqRVVFcjlXT3hXSXhBeFBsMURRdjhiVFY3R3JCNFRyOFZtaXhNWmw3dnVEM0I2Y3hFV0ZQNGZSS0ZkUnE5WUg5dkkyTVg0bE5yMUdCblAzQ2UyeWhVVTE3aEh5QXRMdHczcDBvYmQwUdIBtgFBVV95cUxNdVc2TXZfTEhQZU5UOWxhVGd1YWNjMVZ3MmFBMHRoTjJVUXlwcHkzOEFzeTdoV3FGYnBZTUZrTUh4MGNtN2QyUGhJTEJsYkNqRVVFcjlXT3hXSXhBeFBsMURRdjhiVFY3R3JCNFRyOFZtaXhNWmw3dnVEM0I2Y3hFV0ZQNGZSS0ZkUnE5WUg5dkkyTVg0bE5yMUdCblAzQ2UyeWhVVTE3aEh5QXRMdHczcDBvYmQwUQ?oc=5",
+        "source": "The Economic Times",
+        "published": "Sun, 20 Dec 2026 18:08:00 GMT"
+      },
+      {
         "title": "India's Engineering Students Face A 'Claude-Created Problem' As Campus Placements Slow",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTGNXWVlNMF9SQVV6VUxpRUsyS0V4c0lBWHhmRUxiOHBVN3Z5d21iclI0bWhaM2pZdFQtRlowY1k2WFNTbl9pUG9mZDQyQnpVZ3kxQm91SnpSLVpBbmpwcmw3dVlOX2NlTnpxMHFZWW9OU1phM1VOQm0zNW9mTHJ2QnNHTERNbVhTYXhuZHcxaWhfc1ZUcWoya2l4Ym16UUw2cVFlZGswSzdmUlNUclJnUkNlaGVZNW8wa0FtajdrcGpETVpINGVfLTNLZ3NiT2J10gHWAUFVX3lxTE5kSzc1b1l0RUVaTVVpRjdhakZBaTRmMWpUYW11SGV2WldPUjlFVUtrbUJhc3hwd1l6dVZjdGQ5ZTR4a09mVjdOX0I4Vk95cGJoNU1jaTdMZUhjX2V5WkJ2aU5KbXlNNUxZWXZoaHl0Z1lON1BOLTRhWDJSVnk1TVdqMnB4TC1pS1FFd0hySE9VQ1c0VUR6VzBadWpGTnBQUFdSSE9HMnY4U2Zpc2tNTUlKODBGQVYxcmZHdGtPSWhwRGNfbzRHNHVhRVB3ZkRGdVotaVNPYXc?oc=5",
         "source": "Livemint",
@@ -70,52 +113,83 @@
         "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSkdDazRCR2JGNmZUMmxxQ3lkekFWYVFmM1RDcHZXNV9RZ2M3eWdHMnNpTEdVd19VM196RFhrUWlEYmN1WDFzQTloMm5PM25CY25pSlZvYVJGMEF4aVZLN3pKcXZvUFhCT2lYVzhQaWFibzBHRDdJYlB3YjFDWFprc0RJMzJDeGhKSWlGekVDd3RPaFNOamdHYUJOS1R0YnJ0aUo3Z1ZKdGcwZWFneEFDcktOYmplZGR5Y2lJSFF6Q3lKNkwtVUNGU2k4WGdLcTNILThEQnI2TjVITnVOMXJ2TXM3M0xwaTZtbHFF0gHwAUFVX3lxTFA5VEdsTzhTa2R1bE16VjhvUDVwbDNiV2d3QThoUm9RRHRWYmRSM0RORk5sVTQ5Q3JyUHNJNE5yYUdKVTJtWjdVZWZwSHBOTVo3Z096WHhpOTFWVjRQRVc0YUthTWpEbmRGY2VOamNQMmFBa2tPRWhlc3BIWlAwc0VLeFBqandrNUJjd2piMHpiVEZ2RXhCT0xzOENUSXMzVWtKdWYtQlQ0UTRFM2NtTURzdUZqZzdOMjJlRjRqX1BHcmVfQ1BTblVQQ25jQkdfdVphcmd5cnBIUGNaTVMzSzZOaEF3MVMtRDN6ZVFlT1ZtTw?oc=5",
         "source": "India Today",
         "published": "Tue, 15 Dec 2026 03:39:32 GMT"
-      },
-      {
-        "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
-        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNVctS3NleXhKa3hFSmttc191Rlh3dThxWjY0ajFONld3MzFNWFhyZWdtcGpEdHpab0pDb1I2b1ByMkFzTFd2S0trS0hiN3pLNElUTHZwZjdFLXVGZEdyTjgwRW1hMXZ2aDh5dTNnaThaaXdMUE5Qb0JGampxLVhzcGk5Z3IzWEI2aEt4eW9SanhHeEh0QzRrbHVzTEtKN0pLeTRzdkxsUXpCcjhjV2VUcFpFVlZ0TmxlcHIwTzZXNFhqS3RoNWtNaWIzWERoaDJYYXRwd3JUaDhPREo0TE5JR3lld2hYN1ZOUlZqalZ6VVIzTlhZNllWeXRwU3FHUnVqRmw4X0lhdWFSaGdjQzlGZTVDNDA?oc=5",
-        "source": "Education Times",
-        "published": "Thu, 10 Dec 2026 08:00:00 GMT"
       }
     ],
     "india": [
       {
-        "title": "Cyber attack on Bank of Maharashtra, Rs 92.5 crores siphoned-off, OTP system hacked",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcndINnNfY25zTm5ld0x1THZzUG16eExWck95bkczVmttcjFNTW51X2Fwc1AybFhUd1lPMkZ1eVlIRlN1by1FTE1HUW83a0YyZFlraU5qLUI3T3d0VWw2NHpfaE43dmtEckZzMm1UbWpMZ1JFTWcwaW50NzEweXg0eFRPQ2pXdDYyRjVmVDdXMW1uZklYSGtyNng3dDdjYnE0emFGVGJ1bmktb0xlZXhNYUxQSzhxUld3M054RnBfbklJV1NhODR0RFBOR2gzaW1yM1ZZWW9BUWltWFXSAeIBQVVfeXFMUFRmZ3VsYTVqZ2tpVks5V1htbUw5NUVoc2dJUU5icVJYV0dzTV9qNWc3ZEtqLXU0WjZEZEVncnBKX091Z0xtazZoNnBtV2VvSVVPYjJyS3hOYUEzNndid0w4SjFOd2dRZTVKS1B4VlFTSVp4cm80Qm5LeGRtRTJ0cndBckYxYk4wRDlOWW5DelA2TWZvdF9MV1VoRldCTDA1cmVkdFYtSlpOZkx3WXhPaW9CR0dnSHMxVjNSVDZZSk5Nc0VVQzRJRklGemM2TUQ2Q3Y4c1JoRF9VelhRd3JzbDhiQQ?oc=5",
-        "source": "The Indian Express",
-        "published": "Sat, 19 Dec 2026 22:30:05 GMT"
+        "title": "Parliament Winter Session LIVE: Piyush Goyal says interests of farmers safeguarded in India's FTA deals",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTGEzcTVyNWZNOWd2U1JOalM1QzZRdDRZSlljVXpzdEN0QmpVMGdIUkJFcC0xelY3ZGFlcy1LbGQ4cDVCZG9WWXN1YlM1X0EzTTY4VC1QcDBrMldGNVI5dUIwcmRRME40RWt4cVFTUWVXaEtia3RTMnBNV091Zk5DTkpKeVhubE94YVl0YTRULW1XdzhYUFY1anQwNG5KVC0ySnoyTHJldVdmb2lfeDZucmZuWThSVS1KOWRiR3luMnJXZWRabS1maFBzUE5VWlZRUDRRT19OSlNMcU1MNk94enJyTW50Qnl1QVFWZHdRSTbSAfcBQVVfeXFMT1lNSDg5QzJzVlllYU9qdkhvTDNTbE84UjFjalI4bmVnWTFxUjRFWWlKcENLTmlxVVd6SnJoM21qbmttV3lwV3pSZWxic0RIcjhSRjZpVFdBQW1rYXRveWdIQy1sZGFRWU9IakQ0NHNzbGJseGpUeEt3dUpTdzNQNGF2dlZwRXcxSmxpRDlhQVZ6Q2hHOFh1S2MwdTlZaklfdWdwVk1waXFvR0F0aDdiZ1hQVHdFZ3NfZ2U4NXhNc1k2Tzgxb1lCRzM1TURfSnFpdUlmU0NsVjlndFdKcGNHdzY3bHZ2QktHUEtSWm5Wd3d5MV8yZ3I1UQ?oc=5",
+        "source": "The Hindu",
+        "published": "Mon, 21 Dec 2026 10:01:16 GMT"
       },
       {
-        "title": "Tamil Nadu Minister Keerthana alleges harassment by journalist at temple, BJP targets TVK",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa1RmSFZoZmtpVzJNb2lSTGVGMTMwVzRMQk9QVXlPal9oWW83cXJuMmVQRHRtOGN0U0JBLWZIQUxvVm94RDFCVmVnT1EyWTAyNFo4OFJLcmFDb2NDR0pldlVJS2JTOW1BWTY3ME1yeHYtTWtXQVFJa3FEYXZLWElWNWkyOHJKbXZvLWF0aE5tVXNmdXVkUktBdTNMNERRU0hLV2ZjMlhfUzNIS1E5QU1zdFZqUmFrTTVfU25aS0dYekxndE5nSlRRUmt3dkPSAdIBQVVfeXFMTlJ5aVJTUE1kc0hFWEpKWU5XbDd3ZWczUE10QUJsQnpqcm5UM3B2UkdXM25SZFJiMktIQWZyLVdUcU01TGs2c0k1dXRXUFhiLXE0cE5McEpSaHlmOHJKUW5pNWlwU3NoVUlYelRPS0FtYnk1YUFmUDJFN3RDM3lyX0tqV2ZtNTZwc0NpY2IwdVcwZFgxN0U3dnNtTjUySktDNzlwLUxrRWRtMXVZcy1aOVdvT1VVcnEwNExzbFJ3eVBOaExZRHZGWGZKYUFvSjFwOGhR?oc=5",
-        "source": "India Today",
-        "published": "Sun, 20 Dec 2026 02:47:58 GMT"
-      },
-      {
-        "title": "What's In FIR On Sonia Gandhi: 'Serial No. 388 On A 1980 Voter Roll', And A Forgery Charge",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmhwVlRCOTZEWVdOejZZZ1hIT2FNTnBfdHQwQzhnTnlQdlZYaGpRTUVPSVN2NmdRUkFyTm5wWll2Wkh4bnRxaHZjYkFFR0pUOU5Yd1c1UDdFc2hGTHBpb3NYSkpwTHlLWkdpVUk1NUtQSmc1MjFuUFhOaHRDbDU4WUVOSUsxZ1hGcjRqZHVuUnFybXRvUV93bzlIUE9zbmE5Y1pYX2JtU2NuYXF5QkNrN1VYcGMzRzRSdDliUmo5cDg0azRSMW4zMzBuLWJGSjhS0gHYAUFVX3lxTE5iYmo3enNGZ2F4MEx6STRfSXVRaXNjbkg2T0VnakIxSE5sYkItNEVHcnUzdGdpdWU0REhmVDY4R1dVY2J5MDVlc0sxQ2VxUXZlWVFnSEdyVGsyOWM0NFgyaTdxYUZnN2xodUN4Z3dKUTF4WndEOFFzNHptVlAwVFBYeXV6Vkk2UV9hNklTWHZ0NUpReVphRlJPV25ZblRjWnlpazZENlF0UXFOQUNBbmI5RU8tVExldkM4UTQtaVpScGNBRWZoZlZkbkFFM1FaUjlpS1owMW8wcQ?oc=5",
+        "title": "On Camera, Woman Falls From 15th Floor Balcony Of Burning Gurugram High-Rise",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQmVxU1ktVVEybEJIRFpsdk96M2RMOGEtNi1qUFFnVHNleHZ0bEFsUjZjMzAzS1Vpd0UzbjBWTUxWNUVITWlWTFZXa0xfcE1Yb3g4TWViSklwV0Q4ekNkdTdDbnRjcXBuZWgyMUh6OVU4SEdrWWoxMjRkWURubjkzOWdPUnVlWm56NTMxdEpNcFdoMGkzWGRYTUZkX3FmbklxLW5Qd2dZZWRzclpvMHfSAbYBQVVfeXFMTm54RDdORnJHR21yVmtmV3lQOUlQZFg4UmpVNU11NXJQRkxWM2oyNGRlNjhudS1kSXRtNklwb05hR3F4S20zRHhsUVdHanJGNE02NkQ1d2ppTkgzTUxrbHlaa1BFNVJnM1k5ZnpZaEJwMzlheWp4ZFlBS3hLejJJVVBXS2ZnTUN4QzI1bS1qQUVjT2R1R2dHMUtyRnFScDh2SWI2WlVLSlJPbWpOVUdPa3lJd1Y5Rmc?oc=5",
         "source": "NDTV",
-        "published": "Sat, 19 Dec 2026 14:44:42 GMT"
+        "published": "Mon, 21 Dec 2026 04:19:00 GMT"
       },
       {
-        "title": "Delhi Police registers FIR against Sonia Gandhi over pre-citizenship voter entry",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVzAxVEhpUVBJcEJRMGdZSGJfdm5VS21HaEEzWkt6Y0wtUFh1bmtNWEdTZDNGWXNyVlh3NExud1hBTVhkOUpDdmlBT2c2aThzLVdnNUpleGNIZTVzMWxXbUZCQnVMNXVjSU04TWMxTnhOejN2RHNXWHFPV0J3NEdyLUJ0Q0VXR2E3VzVodXlGNVVaXzdnY3JJa3lMb2QxTWx4MU9OaUVhd1RGSnpCcEtCVjgydldyME1IcnR1cHFJaWVzdFBDdEVtYjZfa0VlY1hhMFA5eXVHWXZ6S0ZjMU9rQ3hHQmhTYzB3azlpb1lubUlMTXI5YkxBOFExYnlWUdIBgwJBVV95cUxOeVJvVHloa2hFeFRoTnYzS0ZWamd2MW5TNjM2eVI1RHVwLWg4ZnJZVkN6R2ptaDcteWw3THZJWUZmSnJYZXZnNTItWVFDbi04TXMxNjU0d0RhWExteWNGSVB6ajVzc29MdEFvWWdGZ3MtRWVkSG4waWlfa3ZCSENBWldnNGZtUTk5N3ctMHh6aURCUWg5Rm5kcTVrWkFQQmE3YWpXcGY3OEdoT1JQUWxRZ0NfcnRVM3NjUURYZVg0ZTUzVkZyYS00YUR6VU9oZGN4M29mZXNnYUJOdGh0ODRBZVdSOHZ3ZXFYWTBEUFNaYnRTYk1rWFZjdFlLQ0JQRU1pLV9R?oc=5",
+        "title": "Rogue OpenAI agents ditched work for poetry, raise daughter & get married, humans not invited",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdENiSFoxTE9za2R0YnhlbllLRWNka1JPVlVNb01UZ2Rwa05MbjJVUVM2MlNpMlExbHlFS3E4anl2VER6Q1RvT0dGclp0ZTJYZmVYTjB6bVFBN2MwaGNHZnY4WHFwdFVNeEdlbTJYOFB0OUJyNlRFRlF2VWVvR0MwZGJBSWM5YVMyVk1tNFJJN0szQktZZVV2S3pJYTV3YU43MXItb3Fyd1Vrc1B6SkZnS3VXX2ZaZG5tMEs1RU5BREVSS3hIWlVoYlJSRjBISHl0dW56SXpZQk0xc0R3LUpYc0N2ekFZcWdlS1ppUNIB8gFBVV95cUxPUXdLRkgzWXBRNGpYZml4X2NsWDlFSEQ3eE9SQjlhaGtRNm5qSkFlX1dFYmtZMVBkc0VMbWtlTHVNN3VVYjBWV1d6M2RNdDB0ZXdiSThHRnZUQ1ZJWlAtN0VrRDFhUUQ0dlU5WGF1TGo5ZW13UlBqS2xfS1hoZnduczZ3cmdJUnQ5ZExIR1dYSk41eU04TkQ3Q0ctN1V6ZW5KSTRlclNHR3VDbER6MjZPSkpBdzNPX1F3S1I5ekdTbHZOMTQ3bjc3cnJQci1JM2tjYlVmVUNHTjFJOURMN1lodG5ORmV2SXNJTjljYzQzZGVoQQ?oc=5",
         "source": "India Today",
-        "published": "Sat, 19 Dec 2026 08:40:19 GMT"
+        "published": "Mon, 21 Dec 2026 03:07:23 GMT"
       },
       {
-        "title": "What a Delhi court said while ordering FIR against Sonia Gandhi in electoral rolls case",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVjdPMWRxOHJYR2xWMlozS2ZzbGNYQkw4WE0tU0VRV05JSm9HckY4RXdXeUpnVE9sRzBfdnlWUURocXVzQWFFSHZua3JjRE0yal9HdE9lMnB3VXRDdWc4bzZvUV81VERmekpFYXQ2aXhwS0lqckZoWXFaMUFkcllvb0lOaTc5T05BLUt2Y3M2WG12c3p1aWJpNFhhdG9tRC1JU2ZQYVlmdGFtM1FFLVBidEgtXzZoR3NwU0wydVpzZ01OTVNEMUU3T0RhQUFyeWFEZVVUNdIB2wFBVV95cUxOY0xJLTZFc3ZDVFZad2o4U1FMc1d2NmpaNzU2NFlWcEVWLVBZdTRISzNSYVVlRGp3dVg4bXhPUklrWVRyaXREbEN1Y3F1eTZQdnFJTUxORVRHUFVGQ2dfM0R1U29OOWh1TEU4VW5NOVhiRnNuV2RDOUZHank5UkZVWDQzV1RqZHhjZGl3R3JaSGRzYlJURHJ4RE1DLUhRNi00U2o0U3VXZTJGdXN5a0NYbUl0ZEFmQWhRbkZBZHdieVJaRkFJdlNZNy1NWHc5c1BMa2RTb2lwZS1pcU0?oc=5",
+        "title": "Bigg Boss 20 Updates: Fans unhappy with Qazi Touqeer not winning reality show, backlash for Salman Khan",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHdNYW1SWnFyak03Mng4dDhaN1hEa0xuaTJzY3ozNGI5eml2blplVENGanB5aTFBeV9UNU5YU3NSZGo2QWVyMlh2TVQtR3Fua0lndEVwMDlPa1RYc2NLYTVnZjFSRGlqZ2pCWm9HTGlYRXljYnRfWVMtLUtCanlENF8zTG5wakloMk1hVVljemxUNjhpQXJ0MUM5Z0R5QW9SSjdKS256X1Bub2dUeERya25aOUpGT2tiTEtNVjVwT2RoTWVsbDY1REJvZmlMd9IB1AFBVV95cUxOZVNnRHRFQ1R0TWhwYmRZeTRCSW9iU3V6dHRjQ1VLRWFIa2FJdThXVVg4cGNoLXNTY2ctT0FqaWM1U3pkNzRiTDRLNE9BM2gxTGNVRzlHWDhFQ0VWeUcxazFreFd3MVRCcGZIZjduSmNfSHV0TDlDVHFDbkdvdGJMMkprdk1zNVdSOU5rRTZLbjhTaWx6cU9SbFNhNV9LdUFJaGRsQ0hQQ09aYjJLakg2Mm1rU2Fma0pmQXZ1LV94U18yY2JEMlpzdU5yMFhtVVNWTTYzRA?oc=5",
         "source": "The Indian Express",
-        "published": "Sat, 19 Dec 2026 08:41:07 GMT"
+        "published": "Mon, 21 Dec 2026 10:00:01 GMT"
       },
       {
-        "title": "TCS CTO Harrick Vin calls it Indian IT industry's 'year-to-quantum moment'; sees demand skyrocketing, as",
-        "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQNHN5ZnhUYUxZOEJNckdFYUx1S25fSnZBejF5NWtOM1VqelVnZHRPUFF6OXk5c3RCd3EzTDJWZG1TODRjb1J5ZTRlRnBNRlhrcVNpeUw0VDJudHA0dEpBbXItSzZkcFNHbnpCWnRmelo5TWRjWHM1OU9iNW13TWs3a3A5SnBsVk54MEhmMVhIbzhxMHdTSDcwUml5Zktzclk4Wkg4OWlGSUY4RmRxb1VuU1Z2S0ZBMmdhTy1kSmVrYm1UVU9lVmUtb2dNM284by0xeVpFMnZYM242RTF2OEVWUkRCUVl5eS1HZGNrS2VIaTl0cWlNMHhLTGxNNllUY0hXZmhlTk0xVFRSLUlmVFJXeW16clBoa3FhVGJ6Z0JBNW9XSXYxVERhY21SVWFES29BNnZVel95NWFBQm1ycUlodF90b1BWVVp6bEhMZWZ2eTF3WHpsYUdBY2RreU01TG83Q01LQjFTTDBmYlhtRGfSAfMCQVVfeXFMUGlsRFJvNmVQdEU4d2s2eEVLclRoTzZfdW5IaHNnX0JvVnZPbmNZMlp4bWdwR2gyNXVVNUY5blU5RFRtcGM5NVZkQ0NuUXlWVXJEZlhLYkk5VldWSGxWTW51Rl9Lb0NYN3Y2azkyWVJ4QXIwZksyV0xkVmZnV3NSTkM5WXVlcWNkYTRrZVBlMkFqa1B3cDJKRTg1bnRKMFVNcVRrVHd4YUQtTjM0VjVCMTUwMVh0ZEZvZzBINkhNeXdMSEs5TWlENTdKOGl4eDUtcEJPckE1UjRycTJnSW5zRU9abGtyX2hRdVpJZncxS0pJUnZ3SGQtUjVvQTlIWG9PNnRFMGxLQ1NBSXZoSXZCaWxvbWR3TzVmWTYzM1NfdDNUbTFyTXJDd21FdWhwVGZHeXZ2Wk1KUTFkLXZiWmJ6ZXdTSjRncU9fMXJnVFZLZnpjVEtPb3dKU0VaOGM2Zlg4YnlOYUtOSVhYQjNoZVdJMUs0NGc?oc=5",
+        "title": "Stock Market Today Live Updates: BSE Sensex tumbles over 500 points, NSE Nifty50 slides below 25,600",
+        "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNb0wwNXdqYUNpQ1hET2JHRS1sZlVOODdNMmp5UHJwNzQ1U292WXc3Zlk2M2VaZmRlVWhISENfaTIyVXh0U1ljQWJoMWxPMzYzVVFFTGZtRkMtZlhqUzdnN2hjSVZ4OHVnZTFyZXVuazhmU3dzdlhYZVlZUWp5a2MzaGxPbXlLQi1nWHNKRDVjVDBmVW5jTzR6NlYzcl9reXA1OWdJUEQ5RDVqeEVpeXo0ZEJoUTdPdkxpS2p3djhUYmQzQ0FXOER2NHI5bk02emtOUkNBZUtDVnZoTzRneGVRSFR6YmptcVRQTnFod3Z0SU1mcUdHb29UQ0tVQk1MMFpYQ3dHekViTDBYVkdEQWtfdWNDZk5EVTloRXRZZTJ0aS1ncXo1aWY4elNNZm1mLXZrZjE5eWhn0gG7AkFVX3lxTE9zYkpLZEpXQThTQWhtaVRpbWxQMHlnb1ZoT1gyR196Vm85RFFnMTJNVGlsbnZhWkl5eHpHZmp3alpDd3J2WmF5Qk9CSGhuaVQ1VjBMUHZrV21oZmEzejQ2blNhdER4Y09MNC1Ga3MyVTd0YmRrV0tXZjFVLVJNb0dLUW5rV2U1SWVxREtCRFN2aEZBZ0ZnTnN5eE52d21iOE1aLS03MmlrdGxxaloxUFZmOS1QRlRhaEpMTW9CdzctTHEwbEFhekJJbElodE4xa2dqMXBDcEV2dVBSQjU1LW1NbGVqcWpLZVNxT3JmNG5qMUlkVTR6NEpZdnB1SnJvUVliOFVwM2c1c0h5WTZtWGQydmtoeXAzV3ZMazVOYlFBa1Rud0pIU2ZJc2xrMG1iQXg0RTlDdl8zTEVTNA?oc=5",
         "source": "The Times of India",
-        "published": "Sun, 20 Dec 2026 04:16:00 GMT"
+        "published": "Mon, 21 Dec 2026 07:29:01 GMT"
+      },
+      {
+        "title": "‘Stampede-like situation’: Event called off at Delhi's Sunder Nursery due to overcrowding | India News",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZWlSNFVQanBRbW0xZ2h5MmxEWC1TeGtEUG16U2hOcUJxenN1ZWR1ZEdUWm5ET0xucmhLZXNEM1J0TTZVZ2EwNmtGQmYydWIxbjdyYkZYV2RpM19ISGRFa2lZSGZ0TGJZa2Noa3JyRV9KNmtVbWdhNVFBQ1pSTlk4REo2M3NTM3JZNmlsZnF0cW9BZVA0a2dRSzZsd21yNlRzVjgzZU1PSVNpN2ctNzlTOHVCMzdDTWxzMXNoNzJfT2VIem9iSWNwM2VGX1BYUmxDYUlCeUF3eHFDai12VUtV0gHkAUFVX3lxTFB1MmRXdk44NHczMVo3VWxmb1JfNGRQUnB2Nnd6ZE1OS1Rmd1lVZU9CMHdOaGtOZXRjWGVjaWNQNFBmX0NLTjBDNUdNUEZmSHFYbWJVWFRXTXpyNUpkZXkyQnRzRHhJSWdEcnFvZl9uaEp2a1QxYkJIWk9PUXZid3ZtTThkM2lRVk03c2xkN2xmeVVIMVFPRElVSHJTYTl1aFBUemY4UmhmSnk1R2xvYkxlSEcxY2J0aXFXWkNnTDFRN0FPdk1SQ0dzNFdyNUZyQTRMN0xUanpwVVlwWkV1bENINzVDVA?oc=5",
+        "source": "Hindustan Times",
+        "published": "Mon, 21 Dec 2026 02:29:59 GMT"
       }
     ],
-    "sports": []
+    "sports": [
+      {
+        "title": "From junior world No. 1 to doubles star: The story of Yuki Bhambri",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdFZjdXA3RWtqbVdBYUVHYnFyMVpGNVN1aTVmOEJDZjlzeXFNZEo2Y2E3X291eU5PSEdjOEg1bG50eTBqcGJvRUM5VGZqYko0OGhsS20yZ0tjZjBjcW5ad0wyM1JjekxGQzMyZzJ3eXZRWGF6M0tBSURrdkthWTlVaFZqVnhnd21DVlZqUHlR0gGUAUFVX3lxTE91TUJaY1ZwNUtxQVNTLWZTRlNNbzJyMEw4ckJzVlJYNFJYMkhnQ3JRTnRHMHp6dFdHanZOT3R4TTRRMWlBcjE4ZnlkNWNheFFseHMwMGNURkt1VGlYRFBtVk16LUFrQl91SUZXVUdnWkJVdkRXVUJzRmdkTE9zYlZGQVBZT3Z2NV9ZNXlGa3VyVWtmX24?oc=5",
+        "source": "The Indian Express",
+        "published": "Mon, 21 Dec 2026 04:46:58 GMT"
+      },
+      {
+        "title": "World Tennis League Announces Los Angeles Expansion",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbkFnVURfV09vWjVTbG9VclNseS11blNncXZaUnlDcF9MMVVscXNFTG84TDZ3akFLM2FzNHhsMGsxOE50aTRzWFZiVHNRLUx0RUwwS3NwUFdTSmhWUXVFX25JVkxYcDVGeF84OTFCdEQybE9IclRwNndyZmROX21XTk1aOWRibnpxdFpDd2Y2SFAyVmFKWG1lYXVISWNTVGhEa1dtaTA0a9IBqgFBVV95cUxNU01oTzBjV0Y3LXpkOE0wMUpEdVdKNGEzbmtoNGkySUE4eFdBTFdPN01yQlRIWE94ZUVjbU0yMTM0eTRFZ1NCTHZVeEV6RWN2T3pacFBiZDR0SkYwMHdIVmFRNzBud1Q1eGo4d0RudUo4N1NoTkRoYTlZc1o5Mk9xbkl0SG9FdF9yU2hfTFlSbFlQY0pQbmlsZkgyeDFDc3NkcmRRZm96bndWdw?oc=5",
+        "source": "Rediff.com",
+        "published": "Sun, 20 Dec 2026 12:39:00 GMT"
+      },
+      {
+        "title": "Alexander Zverev Loses €2.8 Million in Luxury Car Deal Involving Former F1 Driver: Report",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRDZTLXdlUmFpaFRCd25HRWlZNHZVZ2hMOEtBT0ZMVmdvQlpLdTIwZnZpcVlWWHJpQUZiLVZhekdCLUQ1QXRRcjV3R2Y3eVhLRTFnei1QS2hkTGZCVndOTkJ1Z3F6cjhOYmgxWWFoNzQ4cEI3SUJ0NFVzZUZFSnA4ektDVEpvSWc3TWc?oc=5",
+        "source": "Yahoo Sports",
+        "published": "Sun, 20 Dec 2026 13:22:30 GMT"
+      },
+      {
+        "title": "The Protect College Sports Act was never really about tennis, but the court became a battleground",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLU43TlFweDlxUHZLLVBRVU5TSV8wdkRqV1NJdXFERWFDQ2o5TEdxSkFsZEJkbHV0NnpTZ1BBeDVSeGNaWUxtR3liSFJaU0wzc01IQVZnUHVYZWhueTFHYXg0RUNyOGRrZnFwYTJuRzJKaWt0ZnZBRTRwWFZ1OWVGYWJxVW05dG91bVRNQmdtUldLaTBlUm5xYzdhenRDZUhpcTJmREd0OA?oc=5",
+        "source": "The New York Times",
+        "published": "Mon, 21 Dec 2026 10:01:15 GMT"
+      },
+      {
+        "title": "'Current situation is not normal': Medvedev says tennis should work more like F1",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNTJZZFA4MS1pRndrT0NRWXVZX2NyWDlKRVRBbXJYemxqTEt6X0t6NkRLWklVbHlfamZSWkN5SVllSlFJS3dWSnZOMzcwSTlIM0VmblBpOXFoVlNUdnR0cHdrZGE3X3JjdzFEdVBaVy1XQTdGQzBDRElTaWRYWm9aTU1xaXhBR2ltZGg4b3k1UlBIbjVyT3I0c0ZnRks0dC1aZFBhb2pWWVJSeDR4SXJqMzYtdnZ0MkYzZFBNMjRXc0Y0YW9qTUhodFBXN3o1dGQ0YVE?oc=5",
+        "source": "Flashscore.com",
+        "published": "Sun, 20 Dec 2026 10:21:31 GMT"
+      },
+      {
+        "title": "Former WTA star makes Novak Djokovic admission despite being ‘a big Roger Federer fan’",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb18wV1VOV3l0UGJNMEtjcEFTRFpDQU5ZUWJXSXdYRl8xQjZ2UHc2RjQwb3NfOHBFOVpiOE9DdzhxLXdkMDczeG5GZE9wZ05JajI4N2NEVHd3TWZQQXBlMGdVY2dMQ1NDTkxsWXBVajYwRndjUXNjLUdzNENIZ3hFRGRXRWlxRVdXdWxzRFZDaWtuWUhOZHpsVF92STNzeE80VlJjc0loN01Nc1dTSXctN01qTFkwOEt5RjR6Zldndw?oc=5",
+        "source": "Tennis365",
+        "published": "Mon, 21 Dec 2026 06:56:09 GMT"
+      }
+    ]
   }
 }
