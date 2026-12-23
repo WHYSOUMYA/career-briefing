@@ -1,24 +1,12 @@
 {
-  "generated_at": "2026-12-22T09:51:52.890241+00:00",
+  "generated_at": "2026-12-23T09:36:38.405764+00:00",
   "categories": {
     "affairs": [
-      {
-        "title": "Razorpay Launches ACE, a Gateway to Agentic Commerce for 5,000+ Brands",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQTN1ZE1LUUlES2VVMEdQaFZqYUVGVVpQM0k1SFRpZlM5VkZud2s4dVNaQnItd3ZGNW5CUFRlcTJqR1p3X2c2R2hEbGVNYmF1NVZwU1RXTHI0OWZzc1psU0F6b2p6R21TZHlZeGZhd3o3WFNadndwSzdaU2dRUFI4U0sxclVNZUlGVmN3TXBBd1prQkJOZmNfZDdGYk5zM0tpdDRlUjRrRl9GcUk3TWhValpjMzRXSktCZlBR?oc=5",
-        "source": "ANI News",
-        "published": "Tue, 22 Dec 2026 08:34:53 GMT"
-      },
       {
         "title": "Rogue AI agents: Why guardrails are becoming critical for business",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnVURnhCemVjSExYd3ZQcVFzZzNBbHR3QnZpTWl1N3NvWXJEVGlwcXh3NXNOYzYtN2YzVGt0YXlxN2JDOTFhbzVrVVNYZEt5NXVuT3p5QmhHbzkyYlFiM2ZxblQ5OENzTW53QU1ZdGNSLTRDZzBFUjVHZnVEUDcyQi16S2RlaXA2RnRvUlh2NTRzR2ZGWUhwM1pDVXJBazNEMXZyZQ?oc=5",
         "source": "EY",
         "published": "Fri, 18 Dec 2026 10:30:45 GMT"
-      },
-      {
-        "title": "Accenture CEO Julie Sweet may have just busted biggest AI myth; as she tells everyone predicting 'death o",
-        "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxOUUVxTE11cHRObHpKd1Y2WGw0ODlBTlgwT1pUNDBRNjhzb2t1Z0xBUEo3MW1qcFhjbkZ2Y1M2VXpWRmJqMkkxbTdaMTNvTG1DamZGRVIzZ3hNRldqckt1MmVvNDlfWUxpMFhIUlFHTDZtOU9YY3MwMkpSdWZNdlNfUGFzaDBsUl9nMlpGNVIyQWJBeFp5SmhoM0pHdzFMei03eEVsZkJhZVl4N29SdF94ZXpCelZuMGlhS1kxWVR4aGxTS0hrM0JWS3lBWTFOUkplNU0yemI1QzgyU0Itak9DclpXOGkxMVc3cEpjN0t4R2htMmN2eHp6WkJrVjBtakg5amFfYWIxQXRwVXFOSnhya3BZYzlXaVllTk8yV05MV283TW8yZ0JoOXJBMS0wUVFpeXZzNjh1V2JRT2Z6S3N2Z1JXWTZaOVYxMlFlT1g1M2cyU1RCT0ZLdWxuYlppRjZOYUpUaFIxc21pdmVaOFBkdEc2U2V2S3BQUnBuMWJPbUhZc3FKaVg2end5cE3SAZIDQVVfeXFMTm8yakh3TVMzNHlBczU0UC1lMjhOb3NsT3BIa2VMdjRnXzlOVU91OE51aGtHek1xbG5GS3ljY3hHX3JuNnRKSUtLdUNKMGMwNHBzM1ExdEllOGRVY3hZUFVXZXpwWEhkYUw4UEl5UFM3Y01lX3hGWXkwQjA1WTdtM0t1MWxMbmZVczg5QnNXQzJQR1BvQVVzUDh3ZzVVc0NTeVg0Sl94eEpnc2VWRE10TnVpWW83TUpORFNNaWFTNHoycWxMOEgtOVZYczhBQXctbHlJbEg1MmJaQzJLUlRLYVNsbTA3NmlkS3VraXhIWVJCVDhKcVpEd25nbWVIQlJSa0tpN3FaSGVkaHhIMjVUN25zVUN5LUxxdU81Nk5Pc3h2c3VLRnBzWkVsczlEaVVCMmhCMlIzWGhNTTlxcDZ5b3BSUlFnZTBkTENxaks3Vm1Cbm1pRXZhTGJzYjBQcXdYQ1ZmVTNHZHUxdFRCVDBILThtMWxJenJQLVk3VWtwNEJvRnlfVk9zaVdNYTU4R1hqdkZR?oc=5",
-        "source": "The Times of India",
-        "published": "Tue, 22 Dec 2026 02:27:00 GMT"
       },
       {
         "title": "Enterprise Agentic Quotient: India's readiness to scale agentic AI",
@@ -27,19 +15,43 @@
         "published": "Tue, 08 Dec 2026 09:52:57 GMT"
       },
       {
-        "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVTdMVXZZNHdmY2w3NVFheWRsblh1eFIzajJyVHA0Y2J4NzBHRDU0UjJBdklHTjEweTVaT0dvNENzOTRhdG14djhQSlUwSlBuS0w3UXl5R2ZDaWo5cDVKTTM3ZTN0SjExaV9pNW9yZHo5dG1TRS1EQk93dnJ3ek5jYi1FdlhjeGMzMGc3cld0Sy1Ra1NmZG9ibTVBcHQyMlRnYVhyT1d2YUx4VTRldFhzOXNaa1NVVU44NTM2ZFZMcEhPQQ?oc=5",
-        "source": "The Straits Times",
-        "published": "Tue, 22 Dec 2026 09:40:00 GMT"
+        "title": "AI deflation made a tough year even worse for Indian IT services firms",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQVJwMDEzRzdTTkt5eFE5SXNNWFEwdkRxc0ltUE5ZWDJTXzlMamFOMWRyakJYZE9FSTAxRXBDODJuc3VicXpWQUVZamlEei12ZVNnbzAzWUJrRXllZDdGZldMRUVERFNJZ0xmRl9kdXNWMUk4MVo4MV9GRmxpc0FfRHlwWThNTlFoa2NMcmN0aG1wRGFwMDNTQ0g5MjhtREpCU3UtRmM4S0RfSHhoZkxwRUR6TXM5eF9kLWRTV3gtVTJIaHZsX3RXb1RValZXWjNHT01EbGo1dkxoNG9ta0HSAeMBQVVfeXFMTjMzYUVoOF85MWdwTmNSOXNjb3prVHU5RUt6MjJ4dzNQdVVzNHJnZjJlU2NLMXNrYkRmRzdfbG1kdkVlQ2ppVktPSGdjX0Y1WWgtamJOanRKLXF1dHRwbkxuMkhMd1k4SWg0dnl3VWJLemxUZElwVnNqUlZuSVZWSnJyU1FJRHl1Wmdia0d5YnRhZ2VUSWRiRncyVGoybXNDUWpmbXZ1bThrLUZRWlVOMEVlZGZrTWtFLTdBb2tZdThnQ2tRTHpWOHJYMGQtcmZJUHFOd01oRUFlMS1Qbi1yV016Vlk?oc=5",
+        "source": "Business Standard",
+        "published": "Mon, 21 Dec 2026 18:57:22 GMT"
       },
       {
-        "title": "India antitrust watchdog scrutinizing Meta over WhatsApp's block of rival AI agents",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SUTBKSHpDVE1oQm04ekd1enpVUFFla2cyS3hyOWFZZVhlbmhXVEdncWFpbU1PRDFTVjNUME1NLVFEclNSdXVhemlCYUpVeHB5WXZTRGQtaWpvNWE0VHFsY3J1ZVJaQUw3b1FkUA?oc=5",
-        "source": "The Jerusalem Post",
-        "published": "Tue, 22 Dec 2026 08:45:46 GMT"
+        "title": "Ten technology trends to watch out for in the Indian banking sector in 2027",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODBGMkhobG4wMXBpMnNyWHNNMVc5aVZUazN2Wkc3UER2MUtFcFh6RHFoamI0T2RTeTI1SkhuWmxFaE5CMDdwSGVQcTFtMDdrR2Jwel9mM3htZG54ZktOUWhQZWV4Z2NMdHlnU1Izb3pZZGdVSWV4Y1JhWW1hWVpjbDA1dW1aYTlQcEVkWWJEdkdrN0ZSWUM1ZWRnbDNUdUhuUHljdUg5Tm1JR01TYjl0bE1NRXpodDdoUlQzSGw3aDZIcTNqSEVkVDRFMzlsLXBlakE?oc=5",
+        "source": "bfsi.economictimes.indiatimes.com",
+        "published": "Tue, 22 Dec 2026 02:26:46 GMT"
+      },
+      {
+        "title": "NIELIT and Intel India Organized National Leadership Dialogue and Launched Agentic AI Skilling Programs for Preparing India’s Workforce for the Agentic AI Era",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vMUxrLXhnMXZXeVRZRkdydW5qOE9sSU5EOThZS0NFU1lKTkdKalJMRDBLMU96MjludERYZ3ZJOFd5NXRfNjdXU0ozeUwxTURQU3cxTGlVMUROeU45VEUwYnVmYVdvYXFy?oc=5",
+        "source": "Press Information Bureau",
+        "published": "Thu, 03 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Agentic AI Adoption in Indian Enterprises: Growing Adoption, Nascent Scale",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVzJMOTh2eHRYS1pwcW5rbUtjZVRCcWE1OEpwcV91RzFMZEctSTl2OGlRRTdoZ2JNdXo5TDlaaENoX2xBa001OHJoSnc2eF9Hdl9iRTZYQzY0NnMzcVNYRm5FTEticm5GNjVjSXZNVWQzVWxwV1FFV1lpaWxCODZtd2lLQi1VRXhwcVZtQndKX2VOei1IV2xEZWxVWDN2NEFYR3FvNUtiUE1mUFJVV21TLTA3dGM2b1hGRWpZRFhxTQ?oc=5",
+        "source": "Nasscom",
+        "published": "Sat, 12 Dec 2026 11:06:26 GMT"
       }
     ],
     "layoffs": [
+      {
+        "title": "The 10 Biggest Tech Company Layoffs Of 2026",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWVsc1dURHFrQ3pocHE0cEtKUkRzSlpCb0VDLUJZQnduYjMwcmM0clI0NmlES1BGeVJsVjRXMm91dUxvVGZHYVh0RUFTVHJtQ1RhMWlxcFljSmxHVlZTcWRSQ2ZpZlhaWk9mekNHQl8tRi0wR1RiLXZqSXBVNEdfMWx0OUlPTEZKcElxME9CZw?oc=5",
+        "source": "CRN",
+        "published": "Tue, 22 Dec 2026 14:00:00 GMT"
+      },
+      {
+        "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
+        "source": "Yahoo Tech",
+        "published": "Tue, 22 Dec 2026 13:11:18 GMT"
+      },
       {
         "title": "Is AI Taking Away Jobs? What 2026 Tech Layoffs Reveal About the Future of Work",
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUGV5VENGbl9Nd3JfLTFrRTBiQXhBbUdCeEF2ZmM2Wk5IRkxMdkJmNUVuaGprRmtIQVVWR2VDbjdkUjdZQngzM1VHbkdmNVRfa3UzMG5wLWhfT3hsazNzY3pNZGNhbDF5cDNha0F1d3ZLYV9KMjA5Q09wdUZKMHoxUTJiOV9kRHYwUGdiSG1sUnVPOFBhMml3YzU2Sm8zNGJBbE9DSkMzcF95NFVXNFdIMEJwam1CSjFPRnQ3emNYYjgxWUF4TnFHMDdR0gHPAUFVX3lxTE8xZGNwNm40enZsb1ZCc0ppYUs4aEVIZVNVMlkzX1BENkdxaV9IZ3c4TmtEMHdhVVZ6MEpRcXZzTmdzR0dWVGZCak5aUFc4LXJFdnJGVHl1dlNJSlBMWUp2RmtyZnZiMnpZWHE1QVFLWkJJb3R6cXhYblRPN0luYkhzSERwYkFycklsUzZPM2hLVFBCNF9MR2p3Qk5YUGc2SEZSdW5hYzZXZmVoUnZibTBQRTQ3QTJZQkFxVHBWb1h1czZhMFVpTk03SEpGdWhVWQ?oc=5",
@@ -53,36 +65,24 @@
         "published": "Mon, 21 Dec 2026 16:30:00 GMT"
       },
       {
-        "title": "New Layoff Data Show Job Cuts Down 41% So Far This Year",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tRUQ3eGRWZVptRTlGZFB0TlFkS2dtWEZ3Tm4zeDBYeHFOQ1dyUm5nQ2J2TmtNWERob2s5TmlMQVg1aXNFaC1tSk5abVNKOHpsYXQ0bTNRT01ob3Vsb0lqUVNldDJEZWVrMzctdDlhSQ?oc=5",
-        "source": "WSJ",
-        "published": "Mon, 21 Dec 2026 02:03:58 GMT"
-      },
-      {
         "title": "Tech Layoffs 2026: A Look At The Biggest Job Cuts Across Oracle, Amazon, Meta And Microsoft",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSXFLaDZSZ01nMzZyTlNOY3hxek1KVV9RRGsydUlnUmNtUzRnQmJsOW1Qd2IxOXpweHdSa3F1cXFVWXQ3NWwyT3owZ1k4LVcwSHdHbWdQOGo4c1YxZnZpd2QtMXhRbE8tMnNrNVNLSnJjTFMxZzE4cUJlUUZ6MDkyOC0xU3FJS01FNjdWOEFna0RmUFFsMFBlV09Yd3ExU2hKd1ZBTlRXeUlSWDhkcFlvOW52MjVTeVRoNWtYSW5GWTk2Zw?oc=5",
         "source": "Mashable India",
         "published": "Mon, 21 Dec 2026 07:22:47 GMT"
       },
       {
-        "title": "Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVXNQT0NlVHdybUxuTURyN1puQ1NCRklrdjVfVzFZQVhNbnZaVDdGdllfZVc3N1Q1bmRuYlN6REw1ZG9ad0FnUlJQakNwQkd4Vm81RW9VdTlkODZEUFc2Yk4yRWYwQ3RsLXJxd19wZTVNdjRtMWFOR2NBYWR1Y1haclRXOWpzQWpOYXF4YXkwd1hZaXhucWdkOFRXM25XX2lLT0hUN1JsOVN0YkZHaGZBeFFiemFMemdKVTZoWl8zT21ScUJ0WV9yd01qdjFtNDBBc0ZCSFBEMFA5UjRESWFnR3Ntc1Jtbkl1cXdlNFl0TzR3dndSLXlJZWlndmtxcVU?oc=5",
-        "source": "Yahoo Tech",
-        "published": "Fri, 18 Dec 2026 13:03:10 GMT"
-      },
-      {
-        "title": "Year in review: Global tech layoffs cross 165,000 in 2026 amid AI boom",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN2VFbXkyX00yVklXTHZCbUJiR1czTWJZeEZiTWhvVWs3eWVVMGZBSTRQeVN3Yk45OXo4d0tnSXhqaGViVjQ2dTU4WjNkWEhXR0p5V3ZNZDU5cE1PVGNNVjA3T3FZaUFqSzNWaTlYMTRJY2lfajNCUUN4dmtpZUd1eWZqVG55UDN5clM2aTZ1S2o3VlpsRW1kYTFyXzcyNnpKbG50ME4xYXY2ZzlXOWVUU3M4bThuclgwU19UOU50NlVubXJoSnJhVFZ3cVM4RWVaZ2FDStIB2gFBVV95cUxNUlMzd1hoTUF0bldyLUg2elBBblBVZmVfVlRYbm01UHItLXhKc3dhemV6eVVGblFPVDkzamg4Ui1OVUIzelJudFF6aGtmRm1NZk14eElnclpjR0JrYWhsMkNqRGc1VTBpNHdWbzNGWlVtX3U2aURTTFl3cm51NGNRTGNiamJfS3lPdTBORUJmQzVBczM0Ry11ZDZRczVPTDROeHphRFJGMUcxS1p3aHIxcU90S014QVhnUFo2N0hXOHQ3WFhMcXVUcmhPODFBTWVKSUhlc0k1cTJ5QQ?oc=5",
-        "source": "The Economic Times",
-        "published": "Sun, 20 Dec 2026 13:16:11 GMT"
+        "title": "India draws back tech talent amid US immigration uncertainty and layoffs",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOEVYSUt6aVhEeDd1T2h3alRBNmNCMG9xUkVOQmY1Y29WRmFWUzRGenVWdjJSaDZWM2VRdWlvSmFEaHFoOUdLWkg1R2sySFhyNXdlNUtRUTdUTDY2bXBtNWFjTW1SRGt3NlJuaGRhbmJ5VklPRVladG5uaVp6SEJ2ZUU1bHBIR2k5MmgxSGlXQnpwR19qOW5aWjA1S3FfbVVnMV9kdDZsd3BpanNjYVBlWVd5R19sOWZXc1htOURrY1BjM0hIRXRFWlRkZ2F2NHJEWmtrUXV30gHcAUFVX3lxTFB3N1dmOHZxRXhNSHhGMkgxblJIZ3VKS25SbnF6VnVRUkdjZ3pRejI5aVl4Mks4SUpjVUwtcC1LeUs4MmtYMmhzUzlPb1poMUFJTXdjNFB0YktNYUZZcHFIUFFfLUI5aTFQTFFWUkhHbDBua01JQkRUSHhQNzVySlNQUktubk9GTlR5cmRFUEN3TkRkYUZnYzZOcFpfOFBSdnpKeFNDX2JMZ0RPZlFHQW91MjRSdXdtYWtOQjZsWnRMTlJ5dldmQTY1YUdtMDEzVFplYjRTajVLNzh5RGs?oc=5",
+        "source": "BusinessLine",
+        "published": "Tue, 22 Dec 2026 15:20:47 GMT"
       }
     ],
     "placements": [
       {
-        "title": "Kajal Tiwari Joins Crowe Capabilities Center – India as Lead – Campus, India",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yOHRqa1psb2lqNl96RXpiSlh5NU1uVmx6Q1JGVlc2MU9xbzlOY1ZnMWd5VVA0LXlKbVN2djJSVW9aZ3ZwSWhQVVF0V2dEdWx2WnI2RWI4X3R5ZmRGSnZzajJWdmVrNURYYlFQOUlGbjNlM0k?oc=5",
-        "source": "https://hrtoday.in/",
-        "published": "Tue, 22 Dec 2026 01:41:48 GMT"
+        "title": "India’s campus talent landscape pivots to skill-based hiring as 86 percent of employers adopt AI in recruitment: Deloitte India",
+        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOMXN0SDF5YXA1Yzd3N0NuNjFULWh6Z2F5clhkeFNsT3lxRGNmbGpFVjc4ajdFcXRqS1FTZWlTR2F0VEhWcXVoRHZqQWJSRTdpNlYwVmdnRkdmVlBrc2JGU3lWUnYzV3JReXdxUlU1ekRHVnVhaHZXTllETjAxQXlyT2RvcG5kNVFXcmNLLWZNZ1VYQmJyMThjX2tHNEc3SHA0aDd1RGtpYWpINkljM09yR0NTel9jWGNfbXgtNXRGcnVZblRrTnFhazM0aFg1SHV6eUw4QThYOXdreDV6Ujl0MDNXaEJZRTN2UzQxUzJHWXVhWU4tS2pTdGNNY0RxVjFyejRDb2l3?oc=5",
+        "source": "Deloitte",
+        "published": "Thu, 27 Aug 2026 10:34:01 GMT"
       },
       {
         "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
@@ -97,10 +97,10 @@
         "published": "Sat, 19 Dec 2026 09:27:32 GMT"
       },
       {
-        "title": "India's Engineering Students Face A 'Claude-Created Problem' As Campus Placements Slow",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTGNXWVlNMF9SQVV6VUxpRUsyS0V4c0lBWHhmRUxiOHBVN3Z5d21iclI0bWhaM2pZdFQtRlowY1k2WFNTbl9pUG9mZDQyQnpVZ3kxQm91SnpSLVpBbmpwcmw3dVlOX2NlTnpxMHFZWW9OU1phM1VOQm0zNW9mTHJ2QnNHTERNbVhTYXhuZHcxaWhfc1ZUcWoya2l4Ym16UUw2cVFlZGswSzdmUlNUclJnUkNlaGVZNW8wa0FtajdrcGpETVpINGVfLTNLZ3NiT2J10gHWAUFVX3lxTE5kSzc1b1l0RUVaTVVpRjdhakZBaTRmMWpUYW11SGV2WldPUjlFVUtrbUJhc3hwd1l6dVZjdGQ5ZTR4a09mVjdOX0I4Vk95cGJoNU1jaTdMZUhjX2V5WkJ2aU5KbXlNNUxZWXZoaHl0Z1lON1BOLTRhWDJSVnk1TVdqMnB4TC1pS1FFd0hySE9VQ1c0VUR6VzBadWpGTnBQUFdSSE9HMnY4U2Zpc2tNTUlKODBGQVYxcmZHdGtPSWhwRGNfbzRHNHVhRVB3ZkRGdVotaVNPYXc?oc=5",
-        "source": "Livemint",
-        "published": "Wed, 16 Dec 2026 19:49:15 GMT"
+        "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
+        "source": "Reuters",
+        "published": "Sat, 19 Dec 2026 07:03:00 GMT"
       },
       {
         "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
@@ -109,30 +109,36 @@
         "published": "Thu, 10 Dec 2026 08:00:00 GMT"
       },
       {
-        "title": "India’s campus talent landscape pivots to skill-based hiring as 86 percent of employers adopt AI in recruitment: Deloitte India",
-        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOMXN0SDF5YXA1Yzd3N0NuNjFULWh6Z2F5clhkeFNsT3lxRGNmbGpFVjc4ajdFcXRqS1FTZWlTR2F0VEhWcXVoRHZqQWJSRTdpNlYwVmdnRkdmVlBrc2JGU3lWUnYzV3JReXdxUlU1ekRHVnVhaHZXTllETjAxQXlyT2RvcG5kNVFXcmNLLWZNZ1VYQmJyMThjX2tHNEc3SHA0aDd1RGtpYWpINkljM09yR0NTel9jWGNfbXgtNXRGcnVZblRrTnFhazM0aFg1SHV6eUw4QThYOXdreDV6Ujl0MDNXaEJZRTN2UzQxUzJHWXVhWU4tS2pTdGNNY0RxVjFyejRDb2l3?oc=5",
-        "source": "Deloitte",
-        "published": "Thu, 27 Aug 2026 10:34:01 GMT"
+        "title": "India's Engineering Students Face A 'Claude-Created Problem' As Campus Placements Slow",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTGNXWVlNMF9SQVV6VUxpRUsyS0V4c0lBWHhmRUxiOHBVN3Z5d21iclI0bWhaM2pZdFQtRlowY1k2WFNTbl9pUG9mZDQyQnpVZ3kxQm91SnpSLVpBbmpwcmw3dVlOX2NlTnpxMHFZWW9OU1phM1VOQm0zNW9mTHJ2QnNHTERNbVhTYXhuZHcxaWhfc1ZUcWoya2l4Ym16UUw2cVFlZGswSzdmUlNUclJnUkNlaGVZNW8wa0FtajdrcGpETVpINGVfLTNLZ3NiT2J10gHWAUFVX3lxTE5kSzc1b1l0RUVaTVVpRjdhakZBaTRmMWpUYW11SGV2WldPUjlFVUtrbUJhc3hwd1l6dVZjdGQ5ZTR4a09mVjdOX0I4Vk95cGJoNU1jaTdMZUhjX2V5WkJ2aU5KbXlNNUxZWXZoaHl0Z1lON1BOLTRhWDJSVnk1TVdqMnB4TC1pS1FFd0hySE9VQ1c0VUR6VzBadWpGTnBQUFdSSE9HMnY4U2Zpc2tNTUlKODBGQVYxcmZHdGtPSWhwRGNfbzRHNHVhRVB3ZkRGdVotaVNPYXc?oc=5",
+        "source": "Livemint",
+        "published": "Wed, 16 Dec 2026 19:49:15 GMT"
       }
     ],
     "india": [
       {
-        "title": "Investors Lose Rs 8 Lakh Crore In 4 Hours. Why Are Stock Markets Crashing Today?",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMVVRU1VZOUZjLW9SWkhFb1VnSHVmbkVnc29qUnJmTzBtQTRDSUNRTzRyYjY1ZHNXYUFxNnN6eTRWLTc2U1FhU0xtUEtldjVzdlFqeDF6WnV6aWVuUFBEYmVEOFphT0l5bEZKRExvUmczWjJWNVU2N1NCYnd3QlgyZFFna1FSak1YZEdwdXk4cG9tS2EzN0tMNkxwMzFYSVJ3YXR5RFM5WVp1LUI3TlNIVWZXa2F1dTRZYkJlUHNnZ9IBxwFBVV95cUxNZ2NDRGZmMWlvOEQ4T2tGTmh5VWVKb2pINVVzZ05ISkp6Q3ZBUW5aYmFnUzA4Ujl2RFZpZ2JCWXJKYTd0WEMwVTdWUlRsX0ZrTlkwblR2RHAxbDNvZnZzMlRmWjV2NDFqT3F1TUJLQXJCTkVWb2l5cDdSMGMwZy1xU040eWxNTElvN1Jpak1DdGQxeFI1RzkxX29rOUZ6dm52ejhwNDNPdGJvTl9EZldQUkptcm85SEh4REo5RXdJVkQtbzAzWGxr?oc=5",
+        "title": "CCTV Inside DTC Bus Shows How Driver Ran Over Dozens, Then Blamed Brakes",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR0tIUmQ1aUdmNFhCdm1RODRCb2RYVV9TdHFqbC1uOWRMbkVKNGtVM3dJUURES3hnOFpUOWF1ZHQ0RE1qOTh2ZUhRTi1JYnFTcEVHcmhKcUpMUmlnLXdBeVNGdVRTSkgySEJuTl8ySjB0eVN4UVYyU1F5b20xRWZ1NzlZTjRWMVFmc1J6LU1nY0NvNWIza18zdWQwRTdkbFFRRkU1ZFVfX1BWMjBTd1I40gG3AUFVX3lxTFBFcFBqa1FDdnZzUFN3Wi1tRHhHdkN0SjNuVmM4dTQwYW5wNG0xRlpLWDVNYmtSNHNTQ2ZDb1Zydm52MlVhNndIUW5NcFRrX254RHQ4bDVDQnlMZUN0U1ZjcmZlS3FScVgxQ0NPdlR0VUFXdlZ1N3BmdGN0WWRDczM3NVM4SnFEQVpNTVU1Yk1hbGQ4Z19keDFaX2xrZkZoRXFGTU85a2ZEMTF2NVdyV2FDNDhPVkxwdw?oc=5",
         "source": "NDTV",
-        "published": "Tue, 22 Dec 2026 07:14:21 GMT"
+        "published": "Tue, 22 Dec 2026 11:48:38 GMT"
       },
       {
-        "title": "Goa wants tourists. Is its taxi system driving them away?",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWTVUdWptY3pDc3MtOUhUanVtdlhvQmg5NkxtV0gyT1FPd3RFb056a2VEaGxfMHZCVFhoZ2JxWm1BLUx3TThaVGQ2bVp3LWlsbDkyU0pBbU9tUGROTnJzdXQtVXF0OEtzTmlmOTFZdGQ0RV9LQWo5aXNKajgtSEx1TUYzMUw4UUhhQzBoUEZJV19sSDEzY2JkcW9uR3dZRlRWYTgtTmxnTlpGUjFQeFBOT1ZlY3Rac1nSAb4BQVVfeXFMUGtUajNMWUpKWENrRnc5X2hxN3NfZEFFVWZsQzJLNG00U2pUSXMza2VPR3NpTlVaQ2pJWi13OVZRUVhkd1FOYU9VcTRVRzZzZHpjc0xWcG94a2xfT1NBejh1cjI0MHU2Y3o1RG1mNkd3XzJvX05YMHB0WDRMZ0twaEt2dHNJQ0RKdmZFVWxtSVcyQndISHVCVDB2VWlXNHE2UThFMjRlcmlqdDV6ME9kX3V2WDREak9UcVhqQXhhUQ?oc=5",
+        "title": "Today News Headlines for School Assembly, December 23, 2026: India defeats Sri Lanka in first T20I by 5 wickets",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLTUyVXJPYjVjLVY2eHEyU1JrYUN6R2FzSEUzNEx3a2VKVEJWWVhKMTRzU0JaWlB4WXgtLWJuMmVSMHNNSHRwUVk5d0MxazNQcDktaDBtRWdaTnpSTENXT2VSa1hqaTlSWUl5ZFZ5MzBHeVk4dXhEajZGMHVLdTJWcUcxOXc5TmU3NjRQaTJrWHRnREFZMlBwdXZOWlRsN2I2NUVVQ3piWHVmODJjUHVyadIBtwFBVV95cUxOTTlhcjZ4QjdkcFk0RGZtd0g1b3k4VUhtMVVjQkRDbC1aR2hOVTlOM2ktUHdJZFRTR1FiQUo0SmJET085MTVOUDFOcUthLTJTTVEycnZXSTVnSDV5NUMwMWhGVUNUaFk4Rk44QVVOVmhTc1JrMWVoSGFWbDdLLWVxS2tuUXRtY2pkd0JvQW5sSmNpRlR5ODl3RFE5eWdXRVFXR0RrV2JyY2VreWJZcm9EbTlMQVVMQ3c?oc=5",
         "source": "The Indian Express",
-        "published": "Mon, 21 Dec 2026 14:00:05 GMT"
+        "published": "Tue, 22 Dec 2026 11:40:13 GMT"
       },
       {
-        "title": "Breaking News Live December 22: 'Many slogans raised but efforts not made,' PM Modi targets Congress in Varanasi",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcVdmRnZFOUNiQUZYSjAyaVVaY2FXY0t4VVd3dWEwT0gzd1FNSjdTUXVFWnJ3WFFUeDdFTUF0cVYwek5EN1U2YUsyemdhTUFnN29BMmxsQ3I3WkI4dGo5MWQ2SFlzNU50WUtMYS1oaTdlYlljLUh0VzRMZWN5NlVXNWZaZDZ1akU2d3N6VnpDQWZMd1J5N0p2QmlLU1BlYUZHMk5mNkxkTHpQeDJfcHFQcGxVeE9fNDDSAbwBQVVfeXFMTWVaVE5rRFF1THJVaDNDcnhLZk00Y1NhWmxsOENBYldZdkRFZWt5V0Rhd0FQSmFUUUxGbHc1LUhWeWZ1RjU5ZGdsOVZRV21kRHhJbDNEelA5TFVhdHoyWjRFQVhCWTJsR2J4Qjh4b28xeXcxV1EzZWVrNXVkX1pzU0VfTkpXTER3N0JKY255QkdZenJaQ2Rvcm56MUlKX1BlQ3BURDkzMC1IZ21oMG5xRVg4LVJvUjA3Ym4wNjk?oc=5",
+        "title": "Breaking News Live December 23: Rahul Gandhi enroute to Chilkuri mine, West Bengal admin to block entry",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjd3VU9SdXVELVVSWG0wd2x0M0xWRGw1OFVYekRwVGkzVVpIa1FHMnFxWXktZWVRM2ROUmhJdEpRNWw2NTJXZ3hPX3NONzlyc0dkNTNNSDZVYVlVc1lxb0pQVDZjb0xhSnBfazJKdWQtQWMyNlRDRXFnSVJPaFRqa0VMSG83ODV3MENxUFB4UVk4ZDk2bndQekNxUVg5dXVDQXJ1dVRqYnJ3dVhnejZpZDBwYVk5YTTSAbwBQVVfeXFMTmg5YmNPYWVVNzQ3d2tLQzBVWldrQktCNHo3T1hvTU9aS2NWTXFxUU9IUjZxYnMxZXlUTHY5MHlTRHFzVnNjLXo4VmpBT2tNbzRoQ2VMellFSDdhSDc0dHA2dm80SU9MVkk1OXN1MEdtM2pObDBNcGloeEEyRkdhSUlwaF9udVNOcGl5VkpLdTcyNVo3MUpYUjhLWjNNbFNSSktNNmhYUUpzUDFVcXg2OEpNZ0syZzcybkJXY3Y?oc=5",
         "source": "The Times of India",
-        "published": "Tue, 22 Dec 2026 09:15:30 GMT"
+        "published": "Wed, 23 Dec 2026 09:25:16 GMT"
+      },
+      {
+        "title": "Delhi airport operations hit as dense fog engulfs Capital, 12 IndiGo flights cancelled",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOaW5mMGl1UVpKcThGdXBsdWFGVmM3LTd6bDJadVlzaXl1aklUTWpwcDcyQlFwUkx1N0NNVlZYTkc3MENpSEUwaHVId0otNUxZel9ibkx1b3dSSUFuWXd3dWxnU0t2UmJRVWwtLXhLOElTZ1J0RzZGVGstSDZiM0NTci1GQUs2Y0RGRDByWFE4dXlrS3hEX20zRThUUjlnVUJKdHEwNlI5bFMtZWoyUlVSSEV2SndsR0ljSkhIaXRWcGxKQjA0NWFKY0RzT2RfNzQ5d3VtYnZCanNmT3BMTmpUSHM0Ui1pSTBqVTRMLWtlUV9tQ05ZVTd3VVhUNFc1Vm04UzVZ?oc=5",
+        "source": "Hindustan Times",
+        "published": "Wed, 23 Dec 2026 03:53:32 GMT"
       },
       {
         "title": "Lakshadweep 'under siege': Why the island is up in arms against Centre",
@@ -141,24 +147,36 @@
         "published": "Tue, 22 Dec 2026 06:09:29 GMT"
       },
       {
-        "title": "Class 12 student returning from exam, woman headed to party with kids: The lives lost in DTC bus crash | India News",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOM1doYl81SldVQms0TmFLLVJ0ejZ4c210ZUxLWm94NVZVWXpaRnlieVF3WXprS2diOFNvQVItQkIwQkpwUDdlVUxQemNqUUN6XzRrUkwzU2NralJwRjZPb1RlNHNFM2l3ZERHSDZ2c3pRU2FCSmF0aXBxTDNhMEJHc3VCd2VVOWxIYXpIN2NVb2NNMnJubWZZRGFXdXI5TmJydjBsMDM0b1djZHY4UXJuT0JfR2llS1BCRnZ6ZVRUTENOLWE4U3p4Z1BGR2I5MFBTWmo2OF82bUlGdHE2VDhRRFl6clhzV1B6dG53ZEJaT2RySi1NekHSAfsBQVVfeXFMT2RGc3FmZ2hXZVNDUlBfY2tUYm1GRVVLMy1RQUF3TXk0WmJnMzRhby0tbF81SngxWnJ4M2xWVExIMTNnUFg1M244a0V0OUJhdUpJSURJdkNXRGVvbE9SdUJaZ0c2ZDluLXpjVTVkQzh2ck96NjZhRW9xRkg3SGFWZzNDeE5oaVFiYmFHcHNGbWczWXBkaVc2UnRmMl9pd3dtaF8yOVZPRGxBSzZLZlZoU05FTjBsY0VBNFRRQ3Y2a0pWcTRBanV1Y0tyaUdTMjNPdm5ESnUwcm4yWG5VdVg5REJ5WW9GQUJxenFwSF92WFgtVklYanpFRjdtbU0?oc=5",
-        "source": "Hindustan Times",
-        "published": "Mon, 21 Dec 2026 15:09:31 GMT"
-      },
-      {
-        "title": "'Body Parts Stuck To Tyres, Organs Fell Off': Witness Recalls Delhi Bus Horror",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeTBfTWxQakFsTy12eGlHcmZLRWQ4WDlidU9KcE5TZW5ZSEtwZVBZOUxSQkdxdnFqUzQ2Wnh0VTlVVFF1aEVXd3JlbUs1YjYtZ1UzRU9SYV9UdlRzRnFjcDFKTjdhVUNoUFh2QVA4S2dZSHE3bXFGVjFkNnQ0VGtzTGRlUy1Pd0daMTVMYXpGUUhUa3ZRUGtVTUs2ZzE0NjBkYUdSOFpPVmVraFUyRUR4YnZUd3l6bUNiVzR6WGdqZnFlUURIZm1TYXowamJGVFF1T2xfaDY4YTlybC13RlJkMVlzWdIB6wFBVV95cUxPTFJwVlJoWXNnbm5heHNaUi1xSno4TEJUTDZ3bFRPalRHTlpBM1c0ZkVtNUh3eUpsODRLcGpmWXhTY21HMUNTQVpsMFJGbHh3QVlQc2J1dWcydXZVZ2tpUGZrUkR0enZKdEFUODRzNmthTFpvdzFJR2VxdTFaTnhHZmgyMGltRnpNcHdVSURwUi1GOE9wckt0bXV1ZE5VdW9jRUQ1Rk9lbF90bnBLd2NQV3hEMGZ1ZVNxN3R5VURkYjItWll1UFNhYnJoYjZ2dTdwX0gtYWJXRzkyT3ZKSDdNbkhNRGh4eU5yaVFv?oc=5",
-        "source": "NDTV",
-        "published": "Mon, 21 Dec 2026 11:25:53 GMT"
+        "title": "Nine workers who died in Odisha kept generator on entire night, initial probe suggests",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTHdCS1VMeEJOVXZ5eXhyMWh5Zk1mdFpJV0RnMkNVMEdxM2d3bWZ4WHAxM3lWQlRFN3Q5M2NKWFVrbVc1emh3UEZ5VzhWTm1vLWlnWEZaaEVEUnhQQk1tbjhLc1IxdGxpMFZWajVoZFpKbVJBcWhLZkJMclo1aGk0cTBQV0tQYmhKN1o5SUJFWURXLXcwNzZpUy1DTlhleVJXMmt6RnFFRdIBrgFBVV95cUxNZGtUUmhLdVZORDdnZmxxZU1hR1ZOc3hPZDl0TUdvOUg0QUJYNU4xS24wNTc0Y3RRaWYwMHR4MWZMRVJNUHN0Z0tBTXVoQVJNTlVFTlpvTHR6TnEwdk1yTGk0OERha3hqVmRZOFowRjgyYzRLd19Vb1B4NnRwaDVZS2x0SFpia2lUWG1hNmRDSHhmQTZXZGM3V0Y2LVMwOXpqY0NXc3RFSXdIS0tNdmc?oc=5",
+        "source": "The Indian Express",
+        "published": "Wed, 23 Dec 2026 05:46:20 GMT"
       }
     ],
     "sports": [
       {
-        "title": "Jack Draper enters Australian Open qualifying as former British No 1 eyes return from long injury layoff in 2027's first Grand Slam",
-        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTVZkSVJUT21qVUlQSk5FZkZqMXFvWmVHRm1zVlBYMkg0OGxhUFpaYmQ5ell0TXVZMzE5MmdhajRzMFlicUU5RW5iR1RpRG1pdnlpLURvckJ6S29EcnE1eWlrQUZtTXRSSUU3eVFDSDZfNzVoRlEzaVdSb3FMT05RUWt5b2lDS0dRcm1tb242eGRMS0RLenRONTBNMG12T2l6M0dBMVljZFlNSkVYdnpNSnRIQXlaTlRfR2tOVjdmU3YyVlV1cnpNV2dsS1QyU3ZpbDVhUGNYaUt4WmdIYmRYTFY2VTVvZUZ6cFVIOWxkZVlUcG5UdU1nSUROa25YV0N1NUR6aDR4TnU?oc=5",
-        "source": "Sky Sports",
-        "published": "Tue, 22 Dec 2026 08:41:50 GMT"
+        "title": "Doping in sport: Tennis player Akira Santillan given record ban",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQUZXa1ZSTWwxNmFNb0dNYno1S2x2MXd4YU9lNG5JTUVjRUZMSWhXbEVwTE5QaEMzZFpBYlNGcVdrdHdkU3ZpNS1MQk12LUk2Uko3cU5FdUVNRldCemlZZUFFWTY1ZERmLVdQUzMzSzl3aTQ4dTFDa0VOWWtCTV80MnVZQ0pjV3dFLWpPc0dEOHFKUXMxT29LeXFsUkJqbktXc3FVM1FFcHJkeDE4NDVzTzJHWDUyTHEwcHp2cUFnTENUdlh3SnBIVTlqMkQzeXk0ZWdOcmVxcFQzcU9za0hBcmVtVmRKNkt1Qnl1WDA5cw?oc=5",
+        "source": "BBC",
+        "published": "Wed, 23 Dec 2026 07:40:33 GMT"
+      },
+      {
+        "title": "Tennis in 2026 was messy and there’s one thing everyone wants in 2027",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWjR1WUZNVVJvNXFvX0g1TjdVSWs2LUhSNUUyLTVwQm9qb1FSY3RFOG03emF3bnJXNzRmUV9jVnhCSEEyNVNjTDJXd21fVmNGMFd2NkNGaF9obGprUGE2RjVGVWIzVHhXZy1ZRDR5NUVDT2ZjMmdWS1VVUlgzMEQxOWFTTXczZEpIa24yT044QjB1WWVWUG5ubU82bndReDFKYUJPX3dremNVQjJWZy1nSlF5dHpiMkdYcUx5dWJfX1Fobk9n?oc=5",
+        "source": "The Independent",
+        "published": "Wed, 23 Dec 2026 06:00:00 GMT"
+      },
+      {
+        "title": "Join the Mario Tennis Fever Open January 2027",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeUxCWFBWcEY0N0kwODhvbjd2SUlBOENQcEF6Q1Z0a2l4WEFMemlCd0VlMjR2LXhwd2Zza00zcEUtUHNHMGhhaVpvVWFxdERCOWZjSTRVY2dxQWNfRV9IRmc2NHRXRkk2cGpLWEtmMW45dXhxU0pkRzlzb0x3eHlQanBjMnhtaU1LZFZn?oc=5",
+        "source": "Nintendo",
+        "published": "Tue, 22 Dec 2026 18:29:05 GMT"
+      },
+      {
+        "title": "Andy Roddick has one question to ask about Carlos Alcaraz ahead of his 2027 season",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjd6T3JVQ0JyR181N3BzNUNLRGQ3c2p2UHVYQzJ6bHY1SFdDS24xVWFBYlFpanBnNzNWOVNIUWZSTVlvN2xxdDdvQWF6N0ZCQzI1Y0tXR1ZIdkhqaGNKek04Z2E2Yk5waWhKUlRROTdodVN1bzFRZl9sdjBNeVlVQkppUmZ0OVZqYWM0?oc=5",
+        "source": "Yahoo Sports",
+        "published": "Wed, 23 Dec 2026 03:00:00 GMT"
       },
       {
         "title": "How Stan Wawrinka’s star-studded ‘One Last Backhand’ farewell made a tennis ball disappear",
@@ -167,28 +185,10 @@
         "published": "Mon, 21 Dec 2026 16:06:32 GMT"
       },
       {
-        "title": "Nadal to face Shelton as MGM Slam announces 2027 field",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVZIWTAxWjVZUUdFcEJSSTdnTURBYVgzc3AzSFZqMUZnbWJHdGJ6eXpKWnYwbXVvT2E3QTY5RVVxZlRBM2h4YngyYjhHUGlQUm1ibFNrUEdDNTlmUVJNaTBMNGUzU1BRejVqN0JuSG4zOEVGdDFQby1oaWRfbkJ2c2FlYVh1YUppVFB0Mkt6M0JvbUNSUU9Rb0otTjA3bFU?oc=5",
-        "source": "Reuters",
-        "published": "Tue, 22 Dec 2026 06:00:03 GMT"
-      },
-      {
-        "title": "AO 1 Point Slam powered by Haier: Japan winner Nanami Umeda headed to Melbourne",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUlpLVIyZEZpSUFJRDZsdWJFMFB0WHd2YjVmT3JjamZPbTl6SEh6M2ZjSnlwQm5BcFFoUVR6akJGV0F0SkVBbTRjRGhibW0wSlNNYXk0MVZIQkl4dUlBS08yaVloT0JBMnhDNlREN0lZWXBmZDFDY2YwRTlKdTN1cTd3SHFuREJKYzA2Qmc1N2ZxN3dBcEd3SmtuR0g0eXdaZjl3aXI1SlFjdw?oc=5",
-        "source": "Australian Open",
-        "published": "Mon, 21 Dec 2026 21:36:56 GMT"
-      },
-      {
-        "title": "Billie Jean King Cup Finals 2027: United States to host event from next year",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qakdkeUJNclNRUVRKZjNVTlp4MllMbmFPN0p3WHo3cEx0LVVRVy1PNk9QRGJGeG45U0JUN01YU3M4ZFVESDhvWjBXSE80c2hLNFh1MXB5RjVzYzVVMHhGVmJ1RmQwQQ?oc=5",
-        "source": "BBC",
-        "published": "Mon, 21 Dec 2026 14:25:59 GMT"
-      },
-      {
-        "title": "Taylor Fritz Withdraws from Six Kings Slam",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OMXAxNU52OURjRVlqZ1NrWXU5cmxRNGJHQ25PR0dmNnRSbTdxbzV1MUdvSnNISVg4LU1laTQweUVmNVU3T2x6Rzc0NXdzM0VCWlN3WmtSMUZoS2laMjFlYTU3MGJLWXBDNTZzLTBFNEZaVmc?oc=5",
+        "title": "Musetti and Ruud Replace Fritz and de Minaur in Six Kings Slam Field",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZlpKMGxOLVYySzhoVTVRRVdnZzREazNodXZFYkEwbUtsWU9yRHIyd2lwdF9POHk0cjlBcUhMTHd1UzdfUjdIN3dBYmY1eU9XQ2VLcTJZWnhfNHdIUUJNRTZpNkdTa2tYWV9leHlCTi1TTjlnUHlubXh4XzhpY2F5VU1wdi1GUzQwZWh6QUtQVnFfVEh1Ymc?oc=5",
         "source": "Tennis Now",
-        "published": "Mon, 21 Dec 2026 15:48:35 GMT"
+        "published": "Tue, 22 Dec 2026 16:14:19 GMT"
       }
     ]
   }
